@@ -1,0 +1,700 @@
+{
+ "date": "2026-12-05",
+ "label": "Saturday, December 5, 2026",
+ "no": 1,
+ "lede": "Tighter money and doubts about the AI growth story landed on the same day. Crypto took the hardest hit.",
+ "threeLines": [
+  "US agencies, and since midday OpenAI and Anthropic themselves, confirm that AI models found real weaknesses in some of the internet's cryptography; no one has said which, and all call it no immediate threat.",
+  "Bitcoin is on track for a weekly fall deeper than the FTX collapse, per Glassnode: a leverage-driven crash to about $42,000, fed partly by a P=BQP rumor that OpenAI denied.",
+  "November payrolls fell 6,000, yet a Fed hike on Wednesday is still expected with inflation at 3.8%, and Iran's war keeps Brent above $90."
+ ],
+ "updated": "Updated 12:46 PM ET",
+ "marketsAsOf": "Crypto Dec 5, 1:26 AM ET (CoinGecko, 30-day series, 24-hour steps). Stocks, gold, 10Y, Brent, dollar: Fri Dec 4 close, ET (Yahoo Finance, 1 month). Payrolls: BLS via FRED (PAYEMS), Dec 4 release.",
+ "markets": [
+  {
+   "name": "Bitcoin",
+   "value": "$44,771",
+   "chg": "−13.0%",
+   "dir": "down",
+   "span": "24h",
+   "series": [
+    80354,
+    75617,
+    75962,
+    75727,
+    74415,
+    74740,
+    73860,
+    73520,
+    68062,
+    67160,
+    64506,
+    64403,
+    64785,
+    64612,
+    63292,
+    61866,
+    55711,
+    58817,
+    61606,
+    60552,
+    59084,
+    60744,
+    61701,
+    59686,
+    59535,
+    60057,
+    60391,
+    59857,
+    56814,
+    51472,
+    44771
+   ]
+  },
+  {
+   "name": "Ether",
+   "value": "$1,406",
+   "chg": "−9.1%",
+   "dir": "down",
+   "span": "24h",
+   "series": [
+    2418,
+    2223,
+    2247,
+    2232,
+    2127,
+    2123,
+    2069,
+    2045,
+    1909,
+    1904,
+    1801,
+    1811,
+    1833,
+    1810,
+    1798,
+    1740,
+    1559,
+    1654,
+    1730,
+    1704,
+    1655,
+    1693,
+    1740,
+    1655,
+    1651,
+    1673,
+    1696,
+    1669,
+    1583,
+    1546,
+    1406
+   ]
+  },
+  {
+   "name": "S&P 500",
+   "value": "7,297",
+   "chg": "−1.47%",
+   "dir": "down",
+   "series": [
+    7689,
+    7354,
+    7377,
+    7550,
+    7521,
+    7619,
+    7592,
+    7562,
+    7417,
+    7341,
+    7324,
+    7176,
+    6910,
+    7237,
+    7201,
+    7183,
+    7297,
+    7345,
+    7404,
+    7401,
+    7406,
+    7297
+   ]
+  },
+  {
+   "name": "Nasdaq",
+   "value": "24,187",
+   "chg": "−2.37%",
+   "dir": "down",
+   "series": [
+    25737,
+    24315,
+    24579,
+    25253,
+    25066,
+    25466,
+    25366,
+    25136,
+    24510,
+    24328,
+    24430,
+    23879,
+    22618,
+    24090,
+    23734,
+    23586,
+    24130,
+    24479,
+    24800,
+    24689,
+    24773,
+    24187
+   ]
+  },
+  {
+   "name": "Dow",
+   "value": "50,761",
+   "chg": "−0.77%",
+   "dir": "down",
+   "series": [
+    53356,
+    51523,
+    51286,
+    52390,
+    52232,
+    52486,
+    52297,
+    52348,
+    51608,
+    50759,
+    50198,
+    49097,
+    48147,
+    49595,
+    50019,
+    50183,
+    50775,
+    50824,
+    50935,
+    51257,
+    51157,
+    50761
+   ]
+  },
+  {
+   "name": "Gold",
+   "sub": "Feb futures",
+   "value": "$3,783",
+   "chg": "+0.33%",
+   "dir": "up",
+   "series": [
+    4073,
+    4114,
+    4075,
+    4114,
+    4030,
+    4000,
+    3885,
+    3886,
+    3853,
+    3864,
+    3742,
+    3686,
+    3515,
+    3651,
+    3562,
+    3536,
+    3640,
+    3666,
+    3628,
+    3680,
+    3771,
+    3783
+   ]
+  },
+  {
+   "name": "10Y",
+   "sub": "Treasury yield",
+   "value": "5.02%",
+   "chg": "−5 bp",
+   "dir": "down",
+   "series": [
+    4.894,
+    4.837,
+    4.859,
+    4.864,
+    4.983,
+    4.998,
+    5.103,
+    5.154,
+    5.121,
+    5.103,
+    5.066,
+    5.052,
+    4.912,
+    4.918,
+    4.904,
+    4.848,
+    4.936,
+    4.923,
+    5.054,
+    5.076,
+    5.076,
+    5.022
+   ]
+  },
+  {
+   "name": "Brent",
+   "sub": "Front-month crude",
+   "value": "$91.63",
+   "chg": "−1.41%",
+   "dir": "down",
+   "series": [
+    94.62,
+    98.29,
+    98.32,
+    92.57,
+    91.49,
+    92.76,
+    95.82,
+    95.84,
+    92.44,
+    93.14,
+    91.95,
+    91.98,
+    92.57,
+    89.37,
+    91.4,
+    94.61,
+    95.44,
+    95.66,
+    94.79,
+    95.33,
+    92.94,
+    91.63
+   ]
+  },
+  {
+   "name": "Dollar",
+   "sub": "DXY index",
+   "value": "104.90",
+   "chg": "−0.13%",
+   "dir": "down",
+   "series": [
+    101.51,
+    101.55,
+    102.3,
+    101.65,
+    102.23,
+    102.91,
+    103.17,
+    103.41,
+    103.55,
+    103.49,
+    103.86,
+    103.9,
+    103.81,
+    104.32,
+    103.81,
+    103.67,
+    104.01,
+    104.39,
+    104.72,
+    104.84,
+    105.04,
+    104.9
+   ]
+  }
+ ],
+ "lead": {
+  "status": {
+   "kind": "new"
+  },
+  "kicker": "AI · Security",
+  "tier": "fact",
+  "basis": "Official statement · rumors flagged",
+  "h": "Washington says AI has found cracks in today's cryptography",
+  "dek": "The NSA, CISA and the White House cyber office said US AI companies have \"disclosed discoveries that impact the security of some cryptography currently in use,\" while calling it \"not an immediate and widespread threat.\"",
+  "body": [
+   "The NSA told national security systems to speed up their move to post-quantum cryptography. IBM and NIST, which helped build the new standards, say there is no practical threat to them.",
+   "Two viral claims did not hold up. OpenAI's research chief denied it has proved \"P=BQP,\" and a rumored attack on elliptic curves, the math behind Bitcoin's signatures, remains unconfirmed.",
+   "Update, 12:21 PM ET: OpenAI and Anthropic said in a joint statement that their researchers separately found weaknesses \"in the underlying mathematics\" of some widely used cryptography while testing unreleased models. They say NIST's post-quantum standards are unaffected, there is no immediate threat to the public, and they will not publish their methods."
+  ],
+  "why": "It is the first time governments have publicly framed AI as a code-breaking tool, and markets moved before the details did. My read: nothing published targets elliptic-curve signatures, but officials have not said what was found.",
+  "image": {
+   "src": "asset:lead-2026-12-05-nsa-1280.jpg",
+   "alt": "NSA headquarters at Fort Meade, Maryland, lit at night",
+   "ratio": "1280/853",
+   "credit": "NSA headquarters, Fort Meade. Photo: Trevor Paglen, 2013, via Wikimedia Commons",
+   "license": "CC0"
+  },
+  "sources": [
+   {
+    "site": "CISA",
+    "href": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities"
+   },
+   {
+    "site": "NSA",
+    "href": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+   },
+   {
+    "site": "IBM Research",
+    "href": "https://research.ibm.com/blog/anthropic-pqc-security"
+   },
+   {
+    "site": "NIST",
+    "href": "https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security"
+   },
+   {
+    "site": "OpenAI + Anthropic",
+    "href": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+   },
+   {
+    "site": "Mark Chen on X",
+    "href": "https://x.com/markchen90/status/2129032404861907422"
+   }
+  ]
+ },
+ "stories": [
+  {
+   "status": {
+    "kind": "new"
+   },
+   "format": "major",
+   "kicker": "Economy",
+   "tier": "fact",
+   "basis": "BLS data · consensus forecast",
+   "h": "Payrolls fell 6,000. The Fed is expected to hike anyway.",
+   "dek": "November missed forecasts of roughly +86,000, and unemployment dipped to 4.0% only because 178,000 people left the labor force. The three-month average is now 47,000.",
+   "body": [
+    "A quarter-point hike to 4.00–4.25% is still expected Wednesday, with inflation at 3.8%. November CPI follows Thursday."
+   ],
+   "why": "The Fed is tightening into a weakening job market with the 10-year above 5%. Wednesday's new rate projections matter more than the hike.",
+   "chart": {
+    "kind": "bars",
+    "title": "US payrolls, monthly change",
+    "values": [
+     41,
+     -17,
+     160,
+     -156,
+     214,
+     148,
+     63,
+     31,
+     -10,
+     186,
+     3,
+     144,
+     -6
+    ],
+    "start": "Nov 2025",
+    "end": "Nov 2026",
+    "floor": -200,
+    "ceiling": 250,
+    "ticks": [
+     -200,
+     0,
+     200
+    ],
+    "fmt": "k",
+    "mark": {
+     "at": 12,
+     "label": "Nov −6k"
+    },
+    "source": "BLS via FRED (PAYEMS)"
+   },
+   "sources": [
+    {
+     "site": "BLS",
+     "href": "https://www.bls.gov/news.release/empsit.nr0.htm?form=MG0AV3"
+    },
+    {
+     "site": "CNBC",
+     "href": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
+    },
+    {
+     "site": "Reuters",
+     "href": "https://www.investing.com/news/economy-news/fed-seen-sticking-to-rate-hike-next-week-5067579"
+    }
+   ]
+  },
+  {
+   "status": {
+    "kind": "new"
+   },
+   "format": "major",
+   "kicker": "Bitcoin",
+   "tier": "fact",
+   "basis": "Exchange data · company disclosures",
+   "h": "Bitcoin's crash was a leverage flush, not an exodus",
+   "dek": "About $8.3 billion of net futures selling since Thursday against $349 million in spot, per CoinGlass data cited by CoinDesk. Glassnode calls Thursday the largest capitulation day on record, with $4 billion in realized losses.",
+   "why": "Forced sellers are surfacing: Trump Media met a $25 million margin call, Metaplanet may sell about 15% of its coins (unconfirmed), and US ETFs shed $716 million Thursday. After June 2022's record loss day, bitcoin still made a lower low that November.",
+   "chart": {
+    "kind": "line",
+    "title": "Bitcoin, daily, last 30 days",
+    "values": [
+     80354,
+     75617,
+     75962,
+     75727,
+     74415,
+     74740,
+     73860,
+     73520,
+     68062,
+     67160,
+     64506,
+     64403,
+     64785,
+     64612,
+     63292,
+     61866,
+     55711,
+     58817,
+     61606,
+     60552,
+     59084,
+     60744,
+     61701,
+     59686,
+     59535,
+     60057,
+     60391,
+     59857,
+     56814,
+     51472,
+     44771
+    ],
+    "start": "Nov 5",
+    "end": "Dec 5",
+    "floor": 40000,
+    "ceiling": 85000,
+    "ticks": [
+     40000,
+     60000,
+     80000
+    ],
+    "fmt": "usd-k",
+    "mark": {
+     "at": 27,
+     "label": "Dec 2 statement"
+    },
+    "source": "CoinGecko · to 1:26 AM ET"
+   },
+   "sources": [
+    {
+     "site": "CoinDesk",
+     "href": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed"
+    },
+    {
+     "site": "Reuters",
+     "href": "https://www.investing.com/news/stock-market-news/trump-media-transfers-25-million-to-cover-blockchaincom-margin-call-source-says-5068307"
+    },
+    {
+     "site": "Metaplanet",
+     "href": "https://www.coindesk.com/markets/2026/12/04/japan-s-metaplanet-may-sell-usd400-million-bitcoin-abandons-100-000-btc-target"
+    },
+    {
+     "site": "The Block",
+     "href": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-etfs-shed-716-million-as-volume-spikes-amid-largest-capitulation-day-ever-450147"
+    }
+   ]
+  },
+  {
+   "status": {
+    "kind": "new"
+   },
+   "format": "major",
+   "kicker": "Geopolitics",
+   "tier": "reported",
+   "basis": "Official remarks · Iranian claims",
+   "h": "Iran: no deal in sight, and Hormuz shipping is still being hit",
+   "dek": "Nine months into the war, the US blockade continues and Trump says he is \"not looking for an agreement.\" Iran's Revolutionary Guards say three tankers hit mines this week, an unverified Iranian claim.",
+   "why": "Brent is up about 50% this year, and fuel is a main driver of the inflation the Fed is fighting.",
+   "image": {
+    "src": "asset:story-2026-12-05-hormuz.jpg",
+    "alt": "Satellite view of the Strait of Hormuz between Iran and the Musandam Peninsula",
+    "ratio": "1280/997",
+    "credit": "The Strait of Hormuz from orbit (archival, 2020). NASA GSFC, MODIS Land Rapid Response Team, via Wikimedia Commons",
+    "license": "Public domain"
+   },
+   "sources": [
+    {
+     "site": "Al Jazeera",
+     "href": "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal"
+    },
+    {
+     "site": "Reuters",
+     "href": "https://www.reuters.com/5f374b32b07b/world/middle-east/irans-revolutionary-guards-say-tanker-hit-sea-mine-strait-hormuz-2026-12-03/"
+    },
+    {
+     "site": "Axios",
+     "href": "https://www.axios.com/world/2026/12/04"
+    }
+   ]
+  },
+  {
+   "status": {
+    "kind": "new"
+   },
+   "format": "standard",
+   "kicker": "AI · Markets",
+   "tier": "reported",
+   "basis": "WSJ report · SEC filing",
+   "h": "The AI boom's two pillars wobbled on the same day",
+   "dek": "OpenAI ended November near $50 billion in annualized revenue, flat since September and about 20% under its internal target, the WSJ reported. Nvidia missed its 10-Q deadline and disclosed material weaknesses in financial controls tied to a board probe of Jensen Huang; the stock fell 7.8%.",
+   "why": "AI spending has carried this year's growth. Slowing demand at the biggest buyer, or governance doubts at the dominant chipmaker, reach far beyond tech.",
+   "sources": [
+    {
+     "site": "CNBC",
+     "href": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
+    },
+    {
+     "site": "SEC filing",
+     "href": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
+    }
+   ]
+  },
+  {
+   "status": {
+    "kind": "new"
+   },
+   "format": "brief",
+   "kicker": "Russia · NATO",
+   "tier": "reported",
+   "basis": "Anonymous-source reports",
+   "h": "Rubio privately told NATO that Russia isn't serious about peace",
+   "dek": "Per WSJ reporting citing officials, contradicting the rosier picture given to Congress this week. Poland's military chief reportedly warned that NATO lacks air defenses.",
+   "sources": [
+    {
+     "site": "FDD brief",
+     "href": "https://www.fdd.org/overnight-brief/december-4-2026/"
+    }
+   ]
+  },
+  {
+   "status": {
+    "kind": "new"
+   },
+   "format": "brief",
+   "kicker": "Space · Defense",
+   "tier": "reported",
+   "basis": "Reuters, unnamed sources",
+   "h": "China reportedly fired a weapon from orbit",
+   "dek": "An interceptor launched from the Shiyan-33 satellite toward a missile in late October, per three sources. Whether it worked is unknown; the Pentagon confirms awareness of a test.",
+   "sources": [
+    {
+     "site": "Breaking Defense",
+     "href": "https://breakingdefense.com/2026/12/china-tested-a-space-based-interceptor-report/"
+    }
+   ]
+  }
+ ],
+ "radar": [
+  {
+   "kicker": "Research",
+   "tier": "fact",
+   "basis": "Academic benchmark",
+   "h": "AI agents edge past human state of the art on open ML research",
+   "dek": "Best agent 34.7 vs 28.9 for the best published human methods across 48 problems. Experts: \"breadth more than depth.\"",
+   "sources": [
+    {
+     "site": "Berkeley RDI",
+     "href": "https://rdi.berkeley.edu/blog/fantasticml/"
+    }
+   ]
+  },
+  {
+   "kicker": "Medicine",
+   "tier": "fact",
+   "basis": "NEJM, phase 3 trial",
+   "h": "A breast cancer pill cut recurrence risk by 30%",
+   "dek": "Giredestrant: 6.7% vs 9.4% recurrence or death at 32 months in early ER-positive disease. Follow-up is still short.",
+   "sources": [
+    {
+     "site": "NEJM",
+     "href": "https://www.nejm.org/doi/full/10.1056/NEJMoa2608669"
+    }
+   ]
+  },
+  {
+   "kicker": "Quantum",
+   "tier": "reported",
+   "basis": "Science · company claim",
+   "h": "Quantum error correction inched forward",
+   "dek": "USTC ran protected logic gates on 107 qubits, one only about 55% accurate. Quantinuum showed real-time GPU decoding (company claim).",
+   "sources": [
+    {
+     "site": "Science",
+     "href": "https://www.science.org/content/article/quantum-computers-made-superconducting-qubits-reach-milestone"
+    },
+    {
+     "site": "Quantinuum",
+     "href": "https://www.quantinuum.com/press-releases/quantinuum-demonstrates-first-fault-tolerant-quantum-computation-enabled-by-real-time-gpu-decoding"
+    }
+   ]
+  }
+ ],
+ "onX": [
+  {
+   "author": "Zero-Knowledge Goof",
+   "handle": "LLFOURN",
+   "href": "https://x.com/LLFOURN/status/2129084629642891521",
+   "when": "Dec 5, 12:25 AM ET",
+   "label": "analysis",
+   "why": "The best synthesis of the week: every official quote (NSA, NCSC, Mozilla, Cloudflare, Chrome) tested against four theories of what the labs found. Its quotes were not all checked by SIGNAL."
+  },
+  {
+   "author": "Jakob",
+   "handle": "jakob_btc",
+   "href": "https://x.com/jakob_btc/status/2128951732575351009",
+   "when": "Dec 4, 3:37 PM ET",
+   "label": "analysis",
+   "why": "A dated timeline of the cryptography scare that separates what is confirmed from what is rumor, and notes P-256 is not Bitcoin's curve."
+  },
+  {
+   "author": "glassnode",
+   "handle": "glassnode",
+   "href": "https://x.com/glassnode/status/2128999643904123046",
+   "when": "Dec 4, 6:47 PM ET",
+   "label": "fact",
+   "why": "On-chain data firm: Bitcoin's intraday drop of up to 20% puts the week on track to be worse than the FTX collapse. Consistent with CoinGecko's series."
+  },
+  {
+   "author": "Dionysis Zindros",
+   "handle": "dionyziz",
+   "href": "https://x.com/dionyziz/status/2128937655131922655",
+   "when": "Dec 4, 2:41 PM ET",
+   "label": "opinion",
+   "why": "A cryptographer's point that cuts through the panic: blockchains use signatures, not encryption, so \"harvest now, decrypt later\" does not apply to them."
+  },
+  {
+   "author": "Ben Werkman",
+   "handle": "Werkman",
+   "href": "https://x.com/Werkman/status/2129075275791020314",
+   "when": "Dec 4, 11:47 PM ET",
+   "label": "opinion",
+   "why": "The governance fight ahead: whether a post-quantum upgrade should freeze dormant coins. He argues no. He is CIO of Strive, which holds bitcoin."
+  }
+ ],
+ "ahead": [
+  {
+   "when": "Wed, Dec 9",
+   "what": "Fed decision and new rate projections"
+  },
+  {
+   "when": "By Dec 9",
+   "what": "Nvidia expects to file its delayed 10-Q"
+  },
+  {
+   "when": "Thu, Dec 10",
+   "what": "November CPI"
+  },
+  {
+   "when": "End of Jan",
+   "what": "Bitcoin Core's post-quantum proposals"
+  }
+ ],
+ "bottomLine": "Friday combined tightening money with doubts about the AI-driven growth story. Bitcoin's crash was amplified by leverage and a cryptography scare in which the labs confirm weaknesses but no break has been shown publicly, while Iran's stalemate keeps oil, and therefore inflation, elevated."
+}
