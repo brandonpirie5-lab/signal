@@ -1,0 +1,448 @@
+{
+ "date": "2026-12-06",
+ "label": "Sunday, December 6, 2026",
+ "no": 2,
+ "lede": "A no-fork route to quantum-safe bitcoin. Anthropic publishes its loss curve. DeepMind opens AI-written proofs.",
+ "threeLines": [
+  "Espresso Systems published a method for quantum-safe bitcoin spends under today’s rules, already used on mainnet, and its CEO says the relayable version now signs in 3.5 seconds on a laptop.",
+  "Bitcoin rose 6.9% in 24 hours to $45,868 and ether 8.8% to $1,425 by 9:30 AM ET Sunday, after the week’s sell-off.",
+  "Anthropic published its pretraining loss curve, saying most Claude models it released this year used under 1e26 FLOPs, and Google DeepMind opened AI-generated Lean 4 proofs of published papers."
+ ],
+ "updated": "Updated 9:58 AM ET",
+ "correction": {
+  "text": "Yesterday we wrote that unemployment dipped to 4.0% “only because” 178,000 people left the labor force; the rate edged down to 4.0% as the labor force shrank by 178,000, and BLS and CNBC do not attribute the dip solely to that.",
+  "href": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
+ },
+ "marketsAsOf": "Crypto Dec 6, 9:30 AM ET (CoinGecko, 30 days). Stocks, gold, 10Y, Brent, dollar: Fri Dec 4 close, ET (Yahoo Finance, 1 month).",
+ "markets": [
+  {
+   "name": "Bitcoin",
+   "value": "$45,868",
+   "chg": "+6.9%",
+   "dir": "up",
+   "span": "24h",
+   "series": [
+    75458,
+    75885,
+    75955,
+    74798,
+    74329,
+    73500,
+    71556,
+    68909,
+    65875,
+    64764,
+    65142,
+    64949,
+    63587,
+    63500,
+    61679,
+    60235,
+    60865,
+    62843,
+    60355,
+    58131,
+    60693,
+    59186,
+    59275,
+    59888,
+    59033,
+    61042,
+    59564,
+    52766,
+    51469,
+    42899,
+    45868
+   ]
+  },
+  {
+   "name": "Ether",
+   "value": "$1,425",
+   "chg": "+8.8%",
+   "dir": "up",
+   "span": "24h",
+   "series": [
+    2226,
+    2245,
+    2239,
+    2127,
+    2081,
+    2053,
+    2003,
+    1949,
+    1852,
+    1807,
+    1846,
+    1813,
+    1774,
+    1797,
+    1741,
+    1688,
+    1711,
+    1778,
+    1691,
+    1643,
+    1697,
+    1654,
+    1646,
+    1657,
+    1638,
+    1707,
+    1669,
+    1569,
+    1566,
+    1310,
+    1425
+   ]
+  },
+  {
+   "name": "S&P 500",
+   "value": "7,297",
+   "chg": "−1.47%",
+   "dir": "down",
+   "series": [
+    7689,
+    7354,
+    7377,
+    7550,
+    7521,
+    7619,
+    7592,
+    7562,
+    7417,
+    7341,
+    7324,
+    7176,
+    6910,
+    7237,
+    7201,
+    7183,
+    7297,
+    7345,
+    7404,
+    7401,
+    7406,
+    7297
+   ]
+  },
+  {
+   "name": "Nasdaq",
+   "value": "24,187",
+   "chg": "−2.37%",
+   "dir": "down",
+   "series": [
+    25737,
+    24315,
+    24579,
+    25253,
+    25066,
+    25466,
+    25366,
+    25136,
+    24510,
+    24328,
+    24430,
+    23879,
+    22618,
+    24090,
+    23734,
+    23586,
+    24130,
+    24479,
+    24800,
+    24689,
+    24773,
+    24187
+   ]
+  },
+  {
+   "name": "Dow",
+   "value": "50,761",
+   "chg": "−0.77%",
+   "dir": "down",
+   "series": [
+    53356,
+    51523,
+    51286,
+    52390,
+    52232,
+    52486,
+    52297,
+    52348,
+    51608,
+    50759,
+    50198,
+    49097,
+    48147,
+    49595,
+    50019,
+    50183,
+    50775,
+    50824,
+    50935,
+    51257,
+    51157,
+    50761
+   ]
+  },
+  {
+   "name": "Gold",
+   "sub": "Feb futures",
+   "value": "$3,783",
+   "chg": "+0.33%",
+   "dir": "up",
+   "series": [
+    4073,
+    4114,
+    4075,
+    4114,
+    4030,
+    4000,
+    3885,
+    3886,
+    3853,
+    3864,
+    3742,
+    3686,
+    3515,
+    3651,
+    3562,
+    3536,
+    3640,
+    3666,
+    3628,
+    3680,
+    3771,
+    3783
+   ]
+  },
+  {
+   "name": "10Y",
+   "sub": "Treasury yield",
+   "value": "5.02%",
+   "chg": "−5 bp",
+   "dir": "down",
+   "series": [
+    4.894,
+    4.837,
+    4.859,
+    4.864,
+    4.983,
+    4.998,
+    5.103,
+    5.154,
+    5.121,
+    5.103,
+    5.066,
+    5.052,
+    4.912,
+    4.918,
+    4.904,
+    4.848,
+    4.936,
+    4.923,
+    5.054,
+    5.076,
+    5.076,
+    5.022
+   ]
+  },
+  {
+   "name": "Brent",
+   "sub": "Front-month crude",
+   "value": "$91.63",
+   "chg": "−1.41%",
+   "dir": "down",
+   "series": [
+    94.62,
+    98.29,
+    98.32,
+    92.57,
+    91.49,
+    92.76,
+    95.82,
+    95.84,
+    92.44,
+    93.14,
+    91.95,
+    91.98,
+    92.57,
+    89.37,
+    91.4,
+    94.61,
+    95.44,
+    95.66,
+    94.79,
+    95.33,
+    92.94,
+    91.63
+   ]
+  },
+  {
+   "name": "Dollar",
+   "sub": "DXY index",
+   "value": "104.90",
+   "chg": "−0.13%",
+   "dir": "down",
+   "series": [
+    101.51,
+    101.55,
+    102.3,
+    101.65,
+    102.23,
+    102.91,
+    103.17,
+    103.41,
+    103.55,
+    103.49,
+    103.86,
+    103.9,
+    103.81,
+    104.32,
+    103.81,
+    103.67,
+    104.01,
+    104.39,
+    104.72,
+    104.84,
+    105.04,
+    104.9
+   ]
+  }
+ ],
+ "lead": {
+  "section": "crypto",
+  "status": {
+   "kind": "new"
+  },
+  "kicker": "Bitcoin · Post-quantum security",
+  "tier": "fact",
+  "basis": "Espresso Systems’ paper, code and announcement; mainnet transactions on mempool.space",
+  "h": "A way to make bitcoin quantum-safe without waiting for a soft fork",
+  "dek": "Espresso Systems published Practical Quantum-Safe Bitcoin (PQSB), which locks coins behind hash-based one-time signatures using Bitcoin Script as it exists today. Both versions have spent real bitcoin on mainnet.",
+  "body": [
+   "The company says a spend takes about 20 seconds on an Apple M3 laptop. One version relays through the normal network like any payment; its test spend was mined in block 978,456 for about $2 in fees. A stronger “legacy” version, at 124 bits of classical security, must be sent straight to a miner. Earlier methods from StarkWare and Fireblocks needed hours of GPU time per transaction. Espresso says the work is research and has not been audited.",
+   "Update, 9:05 PM ET Saturday: CEO Ben Fisch said the relayable SegWit version is now 20× faster, at 3.5 seconds on an ordinary laptop, and that the paper will be updated Monday."
+  ],
+  "why": "Coins in a PQSB lock expose only hashed commitments on-chain, so a holder can opt in without network-wide agreement. Espresso itself says a protocol soft fork remains the right long-term fix.",
+  "sources": [
+   {
+    "site": "Espresso Systems paper (GitHub)",
+    "href": "https://github.com/EspressoSystems/PQSB/blob/main/Paper/introspection-pqsb.pdf"
+   },
+   {
+    "site": "PQSB code (GitHub)",
+    "href": "https://github.com/EspressoSystems/PQSB"
+   },
+   {
+    "site": "mempool.space: SegWit test spend",
+    "href": "https://mempool.space/tx/aa73b4816285c47069c989753a756c0afe24924a7140fd4456d8c1459e3bc8b7"
+   },
+   {
+    "site": "Ben Fisch on X",
+    "href": "https://x.com/benafisch/status/2129396781960307092"
+   }
+  ],
+  "chart": {
+   "title": "Bitcoin, daily, last 30 days",
+   "values": [
+    75458,
+    75885,
+    75955,
+    74798,
+    74329,
+    73500,
+    71556,
+    68909,
+    65875,
+    64764,
+    65142,
+    64949,
+    63587,
+    63500,
+    61679,
+    60235,
+    60865,
+    62843,
+    60355,
+    58131,
+    60693,
+    59186,
+    59275,
+    59888,
+    59033,
+    61042,
+    59564,
+    52766,
+    51469,
+    42899,
+    45868
+   ],
+   "start": "Nov 6",
+   "end": "Dec 6",
+   "floor": 40000,
+   "ceiling": 80000,
+   "ticks": [
+    40000,
+    60000,
+    80000
+   ],
+   "fmt": "usd-k",
+   "source": "CoinGecko"
+  }
+ },
+ "stories": [
+  {
+   "format": "standard",
+   "section": "ai",
+   "status": {
+    "kind": "new"
+   },
+   "kicker": "Anthropic · Frontier pacing",
+   "tier": "fact",
+   "basis": "Anthropic research post by Jared Kaplan, Dec 4",
+   "h": "Anthropic publishes its pretraining loss curve",
+   "dek": "Chief Science Officer Jared Kaplan answered OpenAI’s recent disclosure with Anthropic’s own curve, and said most Claude models released this year, including frontier ones, were trained with under 1e26 FLOPs. He argues loss is a poor basis for limits: reinforcement learning raised capability with almost no change in loss, and loss caps would push labs toward more of it.",
+   "why": "Two leading labs now publish comparable internal progress data and debate shared limits; Anthropic proposes an aggregate capability index instead of loss alone.",
+   "sources": [
+    {
+     "site": "Anthropic",
+     "href": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+    }
+   ]
+  },
+  {
+   "format": "brief",
+   "section": "ai",
+   "status": {
+    "kind": "new"
+   },
+   "kicker": "Google DeepMind · Mathematics",
+   "tier": "fact",
+   "basis": "DeepMind’s formal-papers repository and README",
+   "h": "DeepMind opens AI-generated proofs of published papers",
+   "dek": "Google DeepMind released Formal Papers, Lean 4 formalizations of mathematics and computer science papers generated autonomously by AI, plus a shared library, PaperLib, sharded into repositories by publication year. Proofs pass the Lean kernel, but the README warns that statements may diverge from the papers and that its notes are not claims of errors in the originals.",
+   "sources": [
+    {
+     "site": "GitHub: google-deepmind/formal-papers",
+     "href": "https://github.com/google-deepmind/formal-papers"
+    }
+   ]
+  }
+ ],
+ "ahead": [
+  {
+   "when": "Mon, Dec 7",
+   "what": "Espresso’s updated PQSB paper (per its CEO)"
+  },
+  {
+   "when": "Wed, Dec 9",
+   "what": "Fed decision and new rate projections; deadline for Nvidia’s delayed 10-Q"
+  },
+  {
+   "when": "Thu, Dec 10",
+   "what": "November CPI"
+  }
+ ],
+ "bottomLine": "The common thread is verification. A Bitcoin defence that relies only on hash functions, labs publishing training data so others can check their pace, and machine-checked proofs all shift trust from assurances to things outsiders can test. None of it is audited yet, which is the next step in each case."
+}
