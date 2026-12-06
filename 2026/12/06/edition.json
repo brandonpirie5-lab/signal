@@ -322,7 +322,7 @@
   "dek": "Espresso Systems published Practical Quantum-Safe Bitcoin (PQSB), which locks coins behind hash-based one-time signatures using Bitcoin Script as it exists today. Both versions have spent real bitcoin on mainnet.",
   "body": [
    "The company says a spend takes about 20 seconds on an Apple M3 laptop. One version relays through the normal network like any payment; its test spend was mined in block 978,456 for about $2 in fees. A stronger “legacy” version, at 124 bits of classical security, must be sent straight to a miner. Earlier methods from StarkWare and Fireblocks needed hours of GPU time per transaction. Espresso says the work is research and has not been audited.",
-   "Update, 9:05 PM ET Saturday: CEO Ben Fisch said the relayable SegWit version is now 20× faster, at 3.5 seconds on an ordinary laptop, and that the paper will be updated Monday."
+   "At 9:05 PM ET Saturday, CEO Ben Fisch said the relayable SegWit version is now 20× faster, at 3.5 seconds on an ordinary laptop, and that the paper will be updated Monday."
   ],
   "why": "Coins in a PQSB lock expose only hashed commitments on-chain, so a holder can opt in without network-wide agreement. Espresso itself says a protocol soft fork remains the right long-term fix.",
   "sources": [
