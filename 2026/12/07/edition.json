@@ -1,0 +1,447 @@
+{
+ "date": "2026-12-07",
+ "label": "Monday, December 7, 2026",
+ "no": 3,
+ "lede": "The NSA weighs curbs on AI code-breaking research. Strive buys the dip and becomes the No. 2 public bitcoin holder.",
+ "threeLines": [
+  "The NSA is weighing security clearances for AI cryptography researchers and a first look at major AI code-breaking findings, with Google, OpenAI and Anthropic already pausing such work, Reuters reported from two unnamed sources.",
+  "Strive bought 758 bitcoin for about $34.6 million, most of it after Friday’s sell-off, and will hold 44,210.2 BTC, its SEC filing shows.",
+  "Bitcoin traded at $46,168 (+0.5% in 24 hours) and ether at $1,444 (+1.4%) on Monday morning, while Smarter Web sold 805 BTC to repay its Coinbase loan."
+ ],
+ "updated": "Updated 9:50 AM ET",
+ "marketsAsOf": "Crypto Dec 7, 9:32 AM ET (CoinGecko, 30 days). Stocks, gold, 10Y, Brent, dollar: Mon Dec 7, 9:34 AM ET, early trading (Yahoo Finance, 1 month).",
+ "markets": [
+  {
+   "name": "Bitcoin",
+   "value": "$46,168",
+   "chg": "+0.5%",
+   "dir": "up",
+   "span": "24h",
+   "series": [
+    75885,
+    75955,
+    74798,
+    74329,
+    73500,
+    71556,
+    68909,
+    65875,
+    64764,
+    65142,
+    64949,
+    63587,
+    63500,
+    61679,
+    60235,
+    60865,
+    62843,
+    60355,
+    58131,
+    60693,
+    59186,
+    59275,
+    59888,
+    59033,
+    61042,
+    59564,
+    52766,
+    51469,
+    42899,
+    45940,
+    46168
+   ]
+  },
+  {
+   "name": "Ether",
+   "value": "$1,444",
+   "chg": "+1.4%",
+   "dir": "up",
+   "span": "24h",
+   "series": [
+    2245,
+    2239,
+    2127,
+    2081,
+    2053,
+    2003,
+    1949,
+    1852,
+    1807,
+    1846,
+    1813,
+    1774,
+    1797,
+    1741,
+    1688,
+    1711,
+    1778,
+    1691,
+    1643,
+    1697,
+    1654,
+    1646,
+    1657,
+    1638,
+    1707,
+    1669,
+    1569,
+    1566,
+    1310,
+    1424,
+    1444
+   ]
+  },
+  {
+   "name": "S&P 500",
+   "value": "7,244",
+   "chg": "−0.73%",
+   "dir": "down",
+   "series": [
+    7354,
+    7377,
+    7550,
+    7521,
+    7619,
+    7592,
+    7562,
+    7417,
+    7341,
+    7324,
+    7176,
+    6910,
+    7237,
+    7201,
+    7183,
+    7297,
+    7345,
+    7404,
+    7401,
+    7406,
+    7297,
+    7244
+   ]
+  },
+  {
+   "name": "Nasdaq",
+   "value": "23,816",
+   "chg": "−1.53%",
+   "dir": "down",
+   "series": [
+    24315,
+    24579,
+    25253,
+    25066,
+    25466,
+    25366,
+    25136,
+    24510,
+    24328,
+    24430,
+    23879,
+    22618,
+    24090,
+    23734,
+    23586,
+    24130,
+    24479,
+    24800,
+    24689,
+    24773,
+    24187,
+    23816
+   ]
+  },
+  {
+   "name": "Dow",
+   "value": "50,850",
+   "chg": "+0.18%",
+   "dir": "up",
+   "series": [
+    51523,
+    51286,
+    52390,
+    52232,
+    52486,
+    52297,
+    52348,
+    51608,
+    50759,
+    50198,
+    49097,
+    48147,
+    49595,
+    50019,
+    50183,
+    50775,
+    50824,
+    50935,
+    51257,
+    51157,
+    50761,
+    50850
+   ]
+  },
+  {
+   "name": "Gold",
+   "sub": "Feb futures",
+   "value": "$3,786",
+   "chg": "+0.07%",
+   "dir": "up",
+   "series": [
+    4114,
+    4075,
+    4114,
+    4030,
+    4000,
+    3885,
+    3886,
+    3853,
+    3864,
+    3742,
+    3686,
+    3515,
+    3651,
+    3562,
+    3536,
+    3640,
+    3666,
+    3628,
+    3680,
+    3771,
+    3783,
+    3786
+   ]
+  },
+  {
+   "name": "10Y",
+   "sub": "Treasury yield",
+   "value": "5.02%",
+   "chg": "0 bp",
+   "dir": "flat",
+   "series": [
+    4.837,
+    4.859,
+    4.864,
+    4.983,
+    4.998,
+    5.103,
+    5.154,
+    5.121,
+    5.103,
+    5.066,
+    5.052,
+    4.912,
+    4.918,
+    4.904,
+    4.848,
+    4.936,
+    4.923,
+    5.054,
+    5.076,
+    5.076,
+    5.022,
+    5.024
+   ]
+  },
+  {
+   "name": "Brent",
+   "sub": "Front-month crude",
+   "value": "$92.09",
+   "chg": "+0.50%",
+   "dir": "up",
+   "series": [
+    98.29,
+    98.32,
+    92.57,
+    91.49,
+    92.76,
+    95.82,
+    95.84,
+    92.44,
+    93.14,
+    91.95,
+    91.98,
+    92.57,
+    89.37,
+    91.4,
+    94.61,
+    95.44,
+    95.66,
+    94.79,
+    95.33,
+    92.94,
+    91.63,
+    92.09
+   ]
+  },
+  {
+   "name": "Dollar",
+   "sub": "DXY index",
+   "value": "104.69",
+   "chg": "−0.20%",
+   "dir": "down",
+   "series": [
+    101.55,
+    102.3,
+    101.65,
+    102.23,
+    102.91,
+    103.17,
+    103.41,
+    103.55,
+    103.49,
+    103.86,
+    103.9,
+    103.81,
+    104.32,
+    103.81,
+    103.67,
+    104.01,
+    104.39,
+    104.72,
+    104.84,
+    105.04,
+    104.9,
+    104.69
+   ]
+  }
+ ],
+ "lead": {
+  "section": "ai",
+  "status": {
+   "kind": "update",
+   "changed": "Reuters reports the NSA has drafted restrictions on AI cryptography research and that Google has also paused its work."
+  },
+  "kicker": "AI · National security",
+  "tier": "reported",
+  "basis": "Reuters, citing two people familiar with the matter (anonymous); NSA, Google, OpenAI and Anthropic did not immediately comment",
+  "h": "The NSA weighs the toughest US limits on cryptography research since the 1990s",
+  "dek": "The agency is considering requiring government security clearances for sensitive cryptography work by people in the AI industry, limiting commercial AI users’ ability to find weaknesses in encryption, and getting a first look at significant AI code-breaking findings, Reuters reported on Sunday.",
+  "body": [
+   "According to the sources, Google, OpenAI and Anthropic have already paused AI-powered cryptography research at the NSA’s request: Google effectively stopped in November, and Anthropic has been in a holding pattern since October. The NSA has shared its proposed rules with AI companies. Reuters could not determine whether they are meant as formal requirements, how they would be enforced, or which agency would police them.",
+   "The report follows Wednesday’s announcement by the NSA and US tech firms that one or more important cryptographic protocols are weaker than previously believed. In a joint statement on Saturday, OpenAI and Anthropic said they have restricted their models from finding new weaknesses in cryptography, and that “slowing legitimate research will not prevent adversaries from making similar discoveries.”"
+  ],
+  "why": "Analysis: Security clearances are common for government contract work but, as Reuters notes, have rarely been used to restrict theoretical science; how the rules would apply to non-US researchers at US labs is unresolved.",
+  "sources": [
+   {
+    "site": "CNBC (Reuters report)",
+    "href": "https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html"
+   },
+   {
+    "site": "The Block",
+    "href": "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823"
+   }
+  ]
+ },
+ "stories": [
+  {
+   "format": "standard",
+   "section": "crypto",
+   "status": {
+    "kind": "new"
+   },
+   "kicker": "Strive · Corporate treasuries",
+   "tier": "fact",
+   "basis": "Strive Form 8-K filed with the SEC, Dec 7",
+   "h": "Strive buys 758 bitcoin, mostly after Friday’s sell-off",
+   "dek": "The Nasdaq-listed company bought 90 BTC at about $51,050 each in the week to Dec 4, then 667.85 BTC for about $30.0 million at an average $44,920 after that week’s market close. Once the second purchase settles on Monday it will hold 44,210.2 BTC. Cash and equivalents were $454.2 million on Dec 4; the filing does not say how the weekend purchase was funded.",
+   "why": "Bitcoin Treasuries’ tracker now ranks Strive second among public companies, behind Strategy, ahead of Twenty One Capital and Metaplanet.",
+   "sources": [
+    {
+     "site": "SEC: Strive 8-K",
+     "href": "https://www.sec.gov/Archives/edgar/data/1920406/000162828026077537/asst-20261207.htm"
+    },
+    {
+     "site": "Bitcoin Treasuries",
+     "href": "https://bitcointreasuries.net/news/strive-becomes-second-largest-public-bitcoin-treasury-company"
+    }
+   ],
+   "chart": {
+    "title": "Bitcoin, daily, last 30 days",
+    "values": [
+     75885,
+     75955,
+     74798,
+     74329,
+     73500,
+     71556,
+     68909,
+     65875,
+     64764,
+     65142,
+     64949,
+     63587,
+     63500,
+     61679,
+     60235,
+     60865,
+     62843,
+     60355,
+     58131,
+     60693,
+     59186,
+     59275,
+     59888,
+     59033,
+     61042,
+     59564,
+     52766,
+     51469,
+     42899,
+     45940,
+     46168
+    ],
+    "start": "Nov 7",
+    "end": "Dec 7",
+    "floor": 40000,
+    "ceiling": 80000,
+    "ticks": [
+     40000,
+     60000,
+     80000
+    ],
+    "fmt": "usd-k",
+    "source": "CoinGecko"
+   }
+  },
+  {
+   "format": "brief",
+   "section": "crypto",
+   "status": {
+    "kind": "new"
+   },
+   "kicker": "Smarter Web · Corporate treasuries",
+   "tier": "fact",
+   "basis": "Smarter Web Company RNS announcement, Dec 7",
+   "h": "Smarter Web sells 805 bitcoin to clear its Coinbase loan",
+   "dek": "The London-listed company sold 805 BTC for about £27.5 million (an average £34,184 each) to repay its Coinbase credit facility in full, leaving 2,100 BTC, more than £8 million in cash and no collateralised debt. It said the loan’s liquidation price was about US$15,000, but that “the near-term risk environment has changed materially”.",
+   "sources": [
+    {
+     "site": "Smarter Web Company (RNS)",
+     "href": "https://data.fca.org.uk/artefacts/NSM/RNS/867183a8-a646-4e19-a425-73d7262fae2c.html"
+    }
+   ]
+  }
+ ],
+ "onX": [
+  {
+   "author": "Dario Amodei",
+   "handle": "DarioAmodei",
+   "href": "https://x.com/DarioAmodei/status/2129813875638100084",
+   "when": "12:42 AM ET, Dec 7",
+   "label": "fact",
+   "why": "Anthropic’s CEO says the company will back internal risk assessments, mandatory testing and auditing, embedded evaluators, a waiting period on recursive self-improvement, and safety-based pacing in state and federal bills."
+  }
+ ],
+ "ahead": [
+  {
+   "when": "Wed, Dec 9",
+   "what": "Fed decision and new rate projections; deadline for Nvidia’s delayed 10-Q"
+  },
+  {
+   "when": "Thu, Dec 10",
+   "what": "November CPI"
+  }
+ ],
+ "bottomLine": "Last week’s finding that some widely used encryption is weaker than believed has now produced a proposed policy response: government control over who may research it. Neither the NSA’s draft rules nor their legal basis have been made public. Separately, two listed bitcoin treasury companies made opposite balance-sheet decisions after Friday’s drop, one adding coins and one selling to remove liquidation risk."
+}
