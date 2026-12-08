@@ -1,0 +1,446 @@
+{
+ "date": "2026-12-08",
+ "label": "Tuesday, December 8, 2026",
+ "no": 4,
+ "lede": "Nine of the biggest institutions in bitcoin pledge money and engineers to a post-quantum upgrade. Nvidia’s China commitments draw scrutiny a day before its delayed filing is due.",
+ "threeLines": [
+  "Nine institutions including BlackRock, Coinbase, Fidelity Digital Assets and Strategy pledged to fund, review and test the post-quantum signature proposals Bitcoin developers committed to deliver by the end of January.",
+  "CBS News reported that Nvidia’s 2020 deal with China’s regulator included a confidential pledge not to move Mellanox’s critical technology to the US, a day before Nvidia’s own Dec 9 target for its delayed 10-Q.",
+  "ICE Futures U.S. filed to accept USDC as margin on crypto futures from Dec 21, and US spot bitcoin ETFs took in $214.0 million on Monday, with bitcoin at $47,375 on Tuesday morning."
+ ],
+ "updated": "Updated 9:37 AM ET",
+ "marketsAsOf": "Crypto Dec 8, 9:35 AM ET (CoinGecko, 30 days). Stocks, gold, 10Y, Brent, dollar: Tue Dec 8, 9:37 AM ET, early trading (Yahoo Finance, 1 month).",
+ "markets": [
+  {
+   "name": "Bitcoin",
+   "value": "$47,375",
+   "chg": "+1.9%",
+   "dir": "up",
+   "span": "24h",
+   "series": [
+    75955,
+    74798,
+    74329,
+    73500,
+    71556,
+    68909,
+    65875,
+    64764,
+    65142,
+    64949,
+    63587,
+    63500,
+    61679,
+    60235,
+    60865,
+    62843,
+    60355,
+    58131,
+    60693,
+    59186,
+    59275,
+    59888,
+    59033,
+    61042,
+    59564,
+    52766,
+    51469,
+    42899,
+    45940,
+    46509,
+    47375
+   ]
+  },
+  {
+   "name": "Ether",
+   "value": "$1,447",
+   "chg": "−0.3%",
+   "dir": "down",
+   "span": "24h",
+   "series": [
+    2239,
+    2127,
+    2081,
+    2053,
+    2003,
+    1949,
+    1852,
+    1807,
+    1846,
+    1813,
+    1774,
+    1797,
+    1741,
+    1688,
+    1711,
+    1778,
+    1691,
+    1643,
+    1697,
+    1654,
+    1646,
+    1657,
+    1638,
+    1707,
+    1669,
+    1569,
+    1566,
+    1310,
+    1424,
+    1452,
+    1447
+   ]
+  },
+  {
+   "name": "S&P 500",
+   "value": "7,253",
+   "chg": "+0.42%",
+   "dir": "up",
+   "series": [
+    7377,
+    7550,
+    7521,
+    7619,
+    7592,
+    7562,
+    7417,
+    7341,
+    7324,
+    7176,
+    6910,
+    7237,
+    7201,
+    7183,
+    7297,
+    7345,
+    7404,
+    7401,
+    7406,
+    7297,
+    7223,
+    7253
+   ]
+  },
+  {
+   "name": "Nasdaq",
+   "value": "23,975",
+   "chg": "+0.63%",
+   "dir": "up",
+   "series": [
+    24579,
+    25253,
+    25066,
+    25466,
+    25366,
+    25136,
+    24510,
+    24328,
+    24430,
+    23879,
+    22618,
+    24090,
+    23734,
+    23586,
+    24130,
+    24479,
+    24800,
+    24689,
+    24773,
+    24187,
+    23826,
+    23975
+   ]
+  },
+  {
+   "name": "Dow",
+   "value": "50,571",
+   "chg": "+0.30%",
+   "dir": "up",
+   "series": [
+    51286,
+    52390,
+    52232,
+    52486,
+    52297,
+    52348,
+    51608,
+    50759,
+    50198,
+    49097,
+    48147,
+    49595,
+    50019,
+    50183,
+    50775,
+    50824,
+    50935,
+    51257,
+    51157,
+    50761,
+    50421,
+    50571
+   ]
+  },
+  {
+   "name": "Gold",
+   "sub": "Feb futures",
+   "value": "$3,805",
+   "chg": "+0.54%",
+   "dir": "up",
+   "series": [
+    4075,
+    4114,
+    4030,
+    4000,
+    3885,
+    3886,
+    3853,
+    3864,
+    3742,
+    3686,
+    3515,
+    3651,
+    3562,
+    3536,
+    3640,
+    3666,
+    3628,
+    3680,
+    3771,
+    3783,
+    3785,
+    3805
+   ]
+  },
+  {
+   "name": "10Y",
+   "sub": "Treasury yield",
+   "value": "4.99%",
+   "chg": "−1 bp",
+   "dir": "down",
+   "series": [
+    4.859,
+    4.864,
+    4.983,
+    4.998,
+    5.103,
+    5.154,
+    5.121,
+    5.103,
+    5.066,
+    5.052,
+    4.912,
+    4.918,
+    4.904,
+    4.848,
+    4.936,
+    4.923,
+    5.054,
+    5.076,
+    5.076,
+    5.022,
+    5.004,
+    4.992
+   ]
+  },
+  {
+   "name": "Brent",
+   "sub": "Front-month crude",
+   "value": "$89.91",
+   "chg": "+0.02%",
+   "dir": "up",
+   "series": [
+    98.32,
+    92.57,
+    91.49,
+    92.76,
+    95.82,
+    95.84,
+    92.44,
+    93.14,
+    91.95,
+    91.98,
+    92.57,
+    89.37,
+    91.4,
+    94.61,
+    95.44,
+    95.66,
+    94.79,
+    95.33,
+    92.94,
+    91.63,
+    89.89,
+    89.91
+   ]
+  },
+  {
+   "name": "Dollar",
+   "sub": "DXY index",
+   "value": "104.75",
+   "chg": "+0.11%",
+   "dir": "up",
+   "series": [
+    102.3,
+    101.65,
+    102.23,
+    102.91,
+    103.17,
+    103.41,
+    103.55,
+    103.49,
+    103.86,
+    103.9,
+    103.81,
+    104.32,
+    103.81,
+    103.67,
+    104.01,
+    104.39,
+    104.72,
+    104.84,
+    105.04,
+    104.9,
+    104.64,
+    104.75
+   ]
+  }
+ ],
+ "lead": {
+  "section": "crypto",
+  "status": {
+   "kind": "new"
+  },
+  "kicker": "Bitcoin · Protocol security",
+  "tier": "fact",
+  "basis": "Bitcoin Security Consortium statement, Dec 7, quoted by Bitcoin Magazine and Decrypt",
+  "h": "BlackRock, Coinbase and seven others pledge to fund and test bitcoin’s post-quantum upgrade",
+  "dek": "The Bitcoin Security Consortium says it will fund, review and test the post-quantum signature proposals that Bitcoin developers committed on December 3 to deliver by the end of January.",
+  "body": [
+   "The nine signatories are Anchorage Digital, ARK Invest, BlackRock, Block, Blockstream, Coinbase, Fidelity Digital Assets, Galaxy and Strategy. Members “will help fund, review, and test these proposals, while respecting the independence of Bitcoin contributors and the open development process,” the group said.",
+   "They also said they will prepare their own systems, work with vendors on compatibility, and “commit engineering and cryptography resources toward an expeditious ecosystem-wide rollout of any changes that achieve consensus.” The developer plan was signed by nine Bitcoin Core contributors as individuals."
+  ],
+  "why": "Analysis: the pledge adds funding and testing capacity from firms that hold or custody a large share of institutional bitcoin. It does not change how upgrades are adopted, and no proposal has yet been published.",
+  "sources": [
+   {
+    "site": "Bitcoin Magazine",
+    "href": "https://bitcoinmagazine.com/news/blackrock-coinbase-strategy-back-quantum"
+   },
+   {
+    "site": "Decrypt",
+    "href": "https://decrypt.co/384739/blackrock-coinbase-galaxy-bitcoin-quantum-defense-plan"
+   },
+   {
+    "site": "Delving Bitcoin: design thread",
+    "href": "https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338"
+   }
+  ]
+ },
+ "stories": [
+  {
+   "format": "standard",
+   "section": "ai",
+   "status": {
+    "kind": "new"
+   },
+   "kicker": "Nvidia · Export controls",
+   "tier": "reported",
+   "basis": "CBS News investigation citing Chinese corporate and government filings and a readout of congressional testimony; Nvidia did not respond",
+   "h": "CBS details Nvidia’s undisclosed 2020 commitments to Beijing as its late quarterly report comes due",
+   "dek": "To win Chinese approval for its purchase of Israel’s Mellanox, Nvidia accepted conditions that included a promise “not to onshore critical technology to the United States,” CBS News reported; it says the agreement helped state-controlled companies buy thousands of Nvidia chips despite US export controls. Nvidia’s chief counsel acknowledged the agreement under questioning from the House China committee last week, according to a readout.",
+   "why": "Nvidia told the SEC it expected to file its delayed 10-Q by Dec 9. Reports that some directors want more time are unconfirmed.",
+   "sources": [
+    {
+     "site": "CBS News",
+     "href": "https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/"
+    },
+    {
+     "site": "China SAMR: 2020 approval decision",
+     "href": "https://www.samr.gov.cn/zt/qhfldzf/art/2020/art_5062ec6932d8429488e4765c83d2d6ea.html"
+    },
+    {
+     "site": "SEC: Nvidia late-filing notice",
+     "href": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
+    }
+   ]
+  },
+  {
+   "format": "brief",
+   "section": "ai",
+   "status": {
+    "kind": "new"
+   },
+   "kicker": "Reflection · Open models",
+   "tier": "fact",
+   "basis": "Reflection research post, Dec 8",
+   "h": "Reflection finishes pretraining Beam 2, an 839B-parameter open-weight base model",
+   "dek": "The mixture-of-experts model has 39 billion active parameters and was trained on 30.7 trillion tokens, up from 501 billion and 23.8 trillion for October’s Beam. Reflection says it beats every other open-weight base model it evaluated on held-out validation sets and doubled compute efficiency over Beam Base, with 92.4% training goodput. The post covers the base model only.",
+   "sources": [
+    {
+     "site": "Reflection",
+     "href": "https://reflection.ai/blog/pretraining-beam2"
+    }
+   ]
+  },
+  {
+   "format": "standard",
+   "section": "crypto",
+   "status": {
+    "kind": "new"
+   },
+   "kicker": "ICE · Stablecoins",
+   "tier": "fact",
+   "basis": "ICE Futures U.S. Submission No. 26-172 to the CFTC, Dec 6",
+   "h": "NYSE owner ICE moves to accept USDC as margin on crypto futures",
+   "dek": "ICE Futures U.S. self-certified a rule change letting firms that carry customer positions accept Circle’s USDC as margin, initially for digital-asset futures cleared at ICE Clear U.S. The change is set to take effect on Dec 21, subject to the CFTC’s review period.",
+   "why": "The exchange’s list of acceptable customer collateral has until now been cash, foreign currencies, Treasuries, marketable securities and bank letters of credit.",
+   "sources": [
+    {
+     "site": "ICE filing (PDF)",
+     "href": "https://www.ice.com/publicdocs/regulatory_filings/26-172_Amendmwnts_to_Rule_5.03%28j%29.pdf"
+    },
+    {
+     "site": "CFTC",
+     "href": "https://www.cftc.gov/IndustryOversight/IndustryFilings/TradingOrganizationRules/69419"
+    }
+   ]
+  },
+  {
+   "format": "brief",
+   "section": "crypto",
+   "status": {
+    "kind": "new"
+   },
+   "kicker": "ETF flows",
+   "tier": "fact",
+   "basis": "Farside Investors daily flow data, Dec 7",
+   "h": "US spot bitcoin ETFs take in $214.0 million on Monday",
+   "dek": "Fidelity’s FBTC drew $340.4 million and ARK’s ARKB $30.0 million, while BlackRock’s IBIT lost $119.6 million. Last week included outflows of $715.6 million on Wednesday and $535.7 million on Friday.",
+   "sources": [
+    {
+     "site": "Farside Investors",
+     "href": "https://farside.co.uk/btc/"
+    }
+   ]
+  }
+ ],
+ "ahead": [
+  {
+   "when": "Wed Dec 9",
+   "what": "Fed rate decision; a quarter-point hike is expected, per reports. Nvidia’s own target date for its delayed 10-Q."
+  },
+  {
+   "when": "Thu Dec 10",
+   "what": "US November CPI (BLS)."
+  },
+  {
+   "when": "Mon Dec 21",
+   "what": "ICE’s USDC margin rule is set to take effect."
+  },
+  {
+   "when": "End of January",
+   "what": "Developers’ target for Bitcoin post-quantum signature proposals."
+  }
+ ],
+ "bottomLine": "Conventional financial infrastructure moved closer to crypto on two fronts: the largest bitcoin custodians and fund managers committed resources to a protocol change they cannot impose, and a major US futures exchange filed to treat a stablecoin as collateral. Wednesday brings both the Fed’s rate decision and Nvidia’s self-imposed filing deadline."
+}
