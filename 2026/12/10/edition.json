@@ -1,0 +1,548 @@
+{
+ "date": "2026-12-10",
+ "label": "Thursday, December 10, 2026",
+ "no": 6,
+ "lede": "The Fed raised rates a quarter point and November inflation held at 3.7% a year, as forecast. An AI cloud builder paused a campus meant for Anthropic, Nvidia filed its late report, and 83 crypto organisations pledged post-quantum roadmaps.",
+ "threeLines": [
+  "The Federal Reserve raised its target range a quarter point to 4–4.25% by a 12–0 vote, and the BLS said November consumer prices fell 0.1% on the month for a 3.7% annual rate, matching forecasts.",
+  "Nscale paused construction of a West Virginia campus meant to supply Anthropic, saying financing is not yet secured, and Nvidia filed its delayed 10-Q disclosing SEC, DOJ and Commerce investigations.",
+  "Bitcoin was at $48,330 on Thursday morning, down 2.5% in 24 hours, as 83 crypto organisations pledged post-quantum roadmaps and US spot bitcoin ETFs took in $177.1 million on Wednesday."
+ ],
+ "updated": "Updated 9:50 AM ET",
+ "marketsAsOf": "Crypto Dec 10, 9:28 AM ET (CoinGecko, 30 days). Stocks, gold, 10Y, Brent, dollar: Thu Dec 10, 9:45 AM ET, early trading (Yahoo Finance, 1 month).",
+ "markets": [
+  {
+   "name": "Bitcoin",
+   "value": "$48,330",
+   "chg": "−2.5%",
+   "dir": "down",
+   "span": "24h",
+   "series": [
+    74329,
+    73739,
+    72430,
+    69507,
+    66787,
+    65425,
+    64131,
+    65079,
+    63874,
+    63978,
+    61818,
+    60512,
+    60664,
+    63697,
+    59953,
+    58013,
+    60810,
+    61432,
+    59060,
+    59640,
+    59120,
+    60591,
+    59782,
+    52451,
+    51908,
+    42240,
+    46031,
+    46596,
+    47628,
+    49578,
+    48330
+   ]
+  },
+  {
+   "name": "Ether",
+   "value": "$1,472",
+   "chg": "−0.1%",
+   "dir": "down",
+   "span": "24h",
+   "series": [
+    2081,
+    2056,
+    2010,
+    1966,
+    1892,
+    1831,
+    1802,
+    1828,
+    1789,
+    1811,
+    1752,
+    1701,
+    1701,
+    1805,
+    1688,
+    1630,
+    1702,
+    1724,
+    1640,
+    1653,
+    1639,
+    1702,
+    1678,
+    1547,
+    1581,
+    1294,
+    1417,
+    1455,
+    1447,
+    1474,
+    1472
+   ]
+  },
+  {
+   "name": "S&P 500",
+   "value": "7,202",
+   "chg": "−0.77%",
+   "dir": "down",
+   "series": [
+    7521,
+    7619,
+    7592,
+    7562,
+    7417,
+    7341,
+    7324,
+    7176,
+    6910,
+    7237,
+    7201,
+    7183,
+    7297,
+    7345,
+    7404,
+    7401,
+    7406,
+    7297,
+    7223,
+    7257,
+    7258,
+    7202
+   ]
+  },
+  {
+   "name": "Nasdaq",
+   "value": "23,900",
+   "chg": "−0.68%",
+   "dir": "down",
+   "series": [
+    25066,
+    25466,
+    25366,
+    25136,
+    24510,
+    24328,
+    24430,
+    23879,
+    22618,
+    24090,
+    23734,
+    23586,
+    24130,
+    24479,
+    24800,
+    24689,
+    24773,
+    24187,
+    23826,
+    24026,
+    24063,
+    23900
+   ]
+  },
+  {
+   "name": "Dow",
+   "value": "50,151",
+   "chg": "−1.15%",
+   "dir": "down",
+   "series": [
+    52232,
+    52486,
+    52297,
+    52348,
+    51608,
+    50759,
+    50198,
+    49097,
+    48147,
+    49595,
+    50019,
+    50183,
+    50775,
+    50824,
+    50935,
+    51257,
+    51157,
+    50761,
+    50421,
+    50739,
+    50735,
+    50151
+   ]
+  },
+  {
+   "name": "Gold",
+   "sub": "Feb futures",
+   "value": "$3,795",
+   "chg": "−0.17%",
+   "dir": "down",
+   "series": [
+    4030,
+    4000,
+    3885,
+    3886,
+    3853,
+    3864,
+    3742,
+    3686,
+    3515,
+    3651,
+    3562,
+    3536,
+    3640,
+    3666,
+    3628,
+    3680,
+    3771,
+    3783,
+    3785,
+    3797,
+    3802,
+    3795
+   ]
+  },
+  {
+   "name": "10Y",
+   "sub": "Treasury yield",
+   "value": "4.95%",
+   "chg": "+1 bp",
+   "dir": "up",
+   "series": [
+    4.983,
+    4.998,
+    5.103,
+    5.154,
+    5.121,
+    5.103,
+    5.066,
+    5.052,
+    4.912,
+    4.918,
+    4.904,
+    4.848,
+    4.936,
+    4.923,
+    5.054,
+    5.076,
+    5.076,
+    5.022,
+    5.004,
+    5.004,
+    4.937,
+    4.951
+   ]
+  },
+  {
+   "name": "Brent",
+   "sub": "Front-month crude",
+   "value": "$90.48",
+   "chg": "+0.87%",
+   "dir": "up",
+   "series": [
+    91.49,
+    92.76,
+    95.82,
+    95.84,
+    92.44,
+    93.14,
+    91.95,
+    91.98,
+    92.57,
+    89.37,
+    91.4,
+    94.61,
+    95.44,
+    95.66,
+    94.79,
+    95.33,
+    92.94,
+    91.63,
+    89.89,
+    90.75,
+    89.7,
+    90.48
+   ]
+  },
+  {
+   "name": "Dollar",
+   "sub": "DXY index",
+   "value": "105.08",
+   "chg": "+0.41%",
+   "dir": "up",
+   "series": [
+    102.23,
+    102.91,
+    103.17,
+    103.41,
+    103.55,
+    103.49,
+    103.86,
+    103.9,
+    103.81,
+    104.32,
+    103.81,
+    103.67,
+    104.01,
+    104.39,
+    104.72,
+    104.84,
+    105.04,
+    104.9,
+    104.64,
+    104.74,
+    104.65,
+    105.08
+   ]
+  }
+ ],
+ "lead": {
+  "section": "world",
+  "status": {
+   "kind": "update",
+   "changed": "The hike flagged as expected in Wednesday’s edition happened: +25 bp, 12–0 vote; November CPI also landed on forecast."
+  },
+  "kicker": "Macro · Markets",
+  "tier": "fact",
+  "basis": "FOMC statement (Federal Reserve); November CPI release (BLS); market move per Bloomberg",
+  "h": "The Fed raises rates to 4–4.25% as November inflation holds at 3.7%",
+  "dek": "The FOMC raised the federal funds target range by a quarter point to 4 to 4‑1/4 percent by a 12–0 vote on Wednesday. On Thursday the BLS said consumer prices fell 0.1% in November as gasoline dropped 8.6%, leaving annual inflation at 3.7%.",
+  "body": [
+   "The statement said “inflation remains elevated” and that the action “will help support a timely return of inflation to the Committee’s 2 percent goal.” Core CPI rose 0.2% on the month and 2.9% over the year, matching forecasts, per CNBC.",
+   "Bitcoin fell as much as 5% intraday on Thursday, reversing much of a 5.5% gain on Wednesday, per Bloomberg."
+  ],
+  "why": "Analysis: rates and inflation are the macro inputs that most directly move crypto and AI-heavy stocks.",
+  "sources": [
+   {
+    "site": "Federal Reserve",
+    "href": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+   },
+   {
+    "site": "BLS",
+    "href": "https://www.bls.gov/news.release/cpi.nr0.htm"
+   },
+   {
+    "site": "CNBC",
+    "href": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
+   },
+   {
+    "site": "Bloomberg",
+    "href": "https://news.bloomberglaw.com/crypto/bitcoins-rebound-to-50-000-falters-as-fed-signals-more-hikes"
+   }
+  ],
+  "chart": {
+   "title": "Bitcoin, daily, last 30 days",
+   "values": [
+    74329,
+    73739,
+    72430,
+    69507,
+    66787,
+    65425,
+    64131,
+    65079,
+    63874,
+    63978,
+    61818,
+    60512,
+    60664,
+    63697,
+    59953,
+    58013,
+    60810,
+    61432,
+    59060,
+    59640,
+    59120,
+    60591,
+    59782,
+    52451,
+    51908,
+    42240,
+    46031,
+    46596,
+    47628,
+    49578,
+    48330
+   ],
+   "start": "Nov 10",
+   "end": "Dec 10",
+   "floor": 40000,
+   "ceiling": 80000,
+   "ticks": [
+    40000,
+    60000,
+    80000
+   ],
+   "fmt": "usd-k",
+   "source": "CoinGecko"
+  }
+ },
+ "stories": [
+  {
+   "format": "standard",
+   "section": "ai",
+   "status": {
+    "kind": "new"
+   },
+   "kicker": "Compute · Financing",
+   "tier": "fact",
+   "basis": "Nscale statement, via Reuters and WV MetroNews",
+   "h": "Nscale pauses construction of the West Virginia campus meant to supply Anthropic",
+   "dek": "Nscale said late Wednesday that “full financing for Monarch is not yet secured” and that work will resume once financing closes, expected in the first quarter of 2027. Reuters reports the campus carries more than $69 billion in planned capital investment and is central to Nscale’s $45 billion computing deal with Anthropic; Nscale also scrapped a $1.65 billion deal to buy Anyscale on Wednesday.",
+   "why": "The stated cause is financing, not demand. Reuters reports Nvidia had been in talks to provide a guarantee for the campus, with terms not finalized, and that CoreWeave, Nebius and Iren fell 2.4% to 3% premarket.",
+   "sources": [
+    {
+     "site": "Reuters (via Investing.com)",
+     "href": "https://www.investing.com/news/stock-market-news/nscale-to-temporarily-pause-work-at-west-virginia-ai-campus-over-financing-delays-5077953"
+    },
+    {
+     "site": "WV MetroNews",
+     "href": "https://wvmetronews.com/2026/12/09/nscale-temporarily-pausing-construction-at-sprawling-monarch-compute-campus-as-company-seeks-to-finalize-financing-for-data-centers/"
+    }
+   ]
+  },
+  {
+   "format": "brief",
+   "section": "ai",
+   "status": {
+    "kind": "update",
+    "changed": "Filed Wednesday within its five-day grace period; no financials restated."
+   },
+   "kicker": "Chips · Filings",
+   "tier": "fact",
+   "basis": "SEC EDGAR filing; CNBC",
+   "h": "Nvidia files its delayed quarterly report and discloses three federal investigations",
+   "dek": "Nvidia filed its Form 10-Q on Wednesday, inside the grace period it had invoked. The filing says the SEC, the Justice Department and the Commerce Department are investigating matters related to export-control compliance and Megaspeed, and it did not restate any financials, per CNBC. CEO Jensen Huang testifies to the House Intelligence Committee in a classified session on Thursday.",
+   "sources": [
+    {
+     "site": "SEC EDGAR",
+     "href": "https://www.sec.gov/Archives/edgar/data/1045810/0001045810-26-000101-index.htm"
+    },
+    {
+     "site": "CNBC",
+     "href": "https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html"
+    }
+   ]
+  },
+  {
+   "format": "standard",
+   "section": "crypto",
+   "status": {
+    "kind": "new"
+   },
+   "kicker": "Security · Industry",
+   "tier": "fact",
+   "basis": "Blockchain Association announcement",
+   "h": "83 crypto organisations commit to publishing post-quantum roadmaps",
+   "dek": "Signatories of a Blockchain Association letter, including Coinbase, PayPal, Ripple, Block, Anchorage Digital, Chainalysis and Uniswap Labs, committed to support open research, build on NIST’s post-quantum standards “as applicable”, and publicly communicate post-quantum roadmaps for their products and infrastructure.",
+   "why": "It widens Monday’s nine-company funding pledge to exchanges, custodians, wallets and investors. CryptoQuant estimates the Bitcoin upgrade could take all of 2027 or longer, per The Block.",
+   "sources": [
+    {
+     "site": "Blockchain Association",
+     "href": "https://theblockchainassociation.org/posts/digital-asset-organizations-commit-to-post-quantum-security-in-joint-industry-letter"
+    },
+    {
+     "site": "The Block",
+     "href": "https://www.theblock.co/newsletters/the-daily/2026-12-10-cryptoquant-bitcoin-quantum-upgrade-2027-or-longer-83-crypto-firms-post-quantum-security-more-news-453114"
+    }
+   ]
+  },
+  {
+   "format": "brief",
+   "section": "crypto",
+   "status": {
+    "kind": "update",
+    "changed": "Inflows slowed to $177.1 million from $418.2 million on Tuesday."
+   },
+   "kicker": "ETFs · Flows",
+   "tier": "fact",
+   "basis": "Farside Investors data, via Hold My Bitcoin; Crypto Briefing",
+   "h": "US spot bitcoin ETFs take in $177.1 million on Wednesday",
+   "dek": "It was a third straight day of net inflows. December to date stands at −$566.2 million through Wednesday.",
+   "sources": [
+    {
+     "site": "Hold My Bitcoin (Farside data)",
+     "href": "https://holdmybitcoin.com/etf-flows/"
+    },
+    {
+     "site": "Crypto Briefing",
+     "href": "https://cryptobriefing.com/bitcoin-etfs-three-day-inflows-810-million/"
+    }
+   ]
+  },
+  {
+   "format": "brief",
+   "section": "crypto",
+   "status": {
+    "kind": "new"
+   },
+   "kicker": "Regulation · Developers",
+   "tier": "fact",
+   "basis": "Selig’s remarks, via CoinDesk and The Block",
+   "h": "CFTC chair says the agency is drafting a framework to spare software developers from registration",
+   "dek": "Chair Michael Selig said Tuesday night the CFTC is working on a proposal to codify no-action relief so developers who only provide software need not register as intermediaries, aiming at protections the Clarity Act sought but that were “not codified into law.”",
+   "sources": [
+    {
+     "site": "CoinDesk",
+     "href": "https://www.coindesk.com/policy/2026/12/08/u-s-derivatives-agency-aims-to-shield-blockchain-developers-with-pending-proposal"
+    },
+    {
+     "site": "The Block",
+     "href": "https://www.theblock.co/news/regulation/2026-12-08-cftc-selig-signals-more-crypto-regulation-452540"
+    }
+   ]
+  }
+ ],
+ "onX": [
+  {
+   "author": "Federal Reserve",
+   "handle": "federalreserve",
+   "href": "https://x.com/federalreserve/status/2131026326706344437",
+   "when": "9:00 AM ET Dec 10",
+   "label": "fact",
+   "why": "Announces an open Board meeting at 10:00 AM ET on final risk-based capital and GSIB surcharge rules."
+  },
+  {
+   "author": "BLS",
+   "handle": "BLS_gov",
+   "href": "https://x.com/BLS_gov/status/2131019760305570113",
+   "when": "8:34 AM ET Dec 10",
+   "label": "fact",
+   "why": "Real average hourly earnings for all employees rose 0.3% in November."
+  }
+ ],
+ "ahead": [
+  {
+   "when": "Thu Dec 10",
+   "what": "Fed Board open meeting on final bank capital rules, 10:00 AM ET. Jensen Huang testifies to the House Intelligence Committee (classified)."
+  },
+  {
+   "when": "Mon Dec 21",
+   "what": "ICE’s USDC margin rule is set to take effect."
+  },
+  {
+   "when": "Wed Jan 13",
+   "what": "US December CPI (BLS)."
+  },
+  {
+   "when": "End of January",
+   "what": "Developers’ target for Bitcoin post-quantum signature proposals."
+  },
+  {
+   "when": "Q1 2027",
+   "what": "Nscale’s expected timing for closing Monarch financing and resuming work."
+  }
+ ],
+ "bottomLine": "Financing costs were the common thread: the central bank tightened again, and an AI builder paused a flagship campus because it could not yet close funding. In crypto, the response to quantum risk widened this week from developers and funders to operating companies, though so far it consists of plans and roadmaps rather than shipped changes."
+}
