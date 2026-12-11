@@ -1,0 +1,548 @@
+{
+ "date": "2026-12-11",
+ "label": "Friday, December 11, 2026",
+ "no": 7,
+ "lede": "Anthropic raised its risk rating for automated AI research, and Nvidia said it will keep ownership of the systems it supplies to regional clouds. Ledger warned of a Taproot flaw in older Bitcoin app versions, and US stocks closed Thursday down about 3%.",
+ "threeLines": [
+  "Anthropic raised its assessment of catastrophic risk from automated AI research from “low” to “uncertain” and said it has delayed pretraining of its next frontier model until January.",
+  "In prepared remarks to the House Intelligence Committee, Nvidia CEO Jensen Huang said Nvidia will supply complete systems to regional cloud providers and retain ownership of them for their entire useful life.",
+  "Ledger told users who sent bitcoin from a Taproot address with a Bitcoin app older than 2.6.0 to move their funds, while US spot bitcoin ETFs posted $40.8 million of net outflows on Thursday."
+ ],
+ "updated": "Updated 9:50 AM ET",
+ "marketsAsOf": "Crypto Dec 11, 9:29 AM ET (CoinGecko, 30 days). Stocks, gold, 10Y, Brent, dollar: Fri Dec 11, 9:29 AM ET, early trading (Yahoo Finance, 1 month).",
+ "markets": [
+  {
+   "name": "Bitcoin",
+   "value": "$46,525",
+   "chg": "−3.4%",
+   "dir": "down",
+   "span": "24h",
+   "series": [
+    73500,
+    72430,
+    69507,
+    66787,
+    65425,
+    64131,
+    65079,
+    63874,
+    63978,
+    61818,
+    60512,
+    60664,
+    63697,
+    59953,
+    58013,
+    60810,
+    61432,
+    59060,
+    59640,
+    59120,
+    60591,
+    59782,
+    52451,
+    51908,
+    42240,
+    46031,
+    46596,
+    47628,
+    49578,
+    48149,
+    46525
+   ]
+  },
+  {
+   "name": "Ether",
+   "value": "$1,441",
+   "chg": "−2.0%",
+   "dir": "down",
+   "span": "24h",
+   "series": [
+    2053,
+    2010,
+    1966,
+    1892,
+    1831,
+    1802,
+    1828,
+    1789,
+    1811,
+    1752,
+    1701,
+    1701,
+    1805,
+    1688,
+    1630,
+    1702,
+    1724,
+    1640,
+    1653,
+    1639,
+    1702,
+    1678,
+    1547,
+    1581,
+    1294,
+    1417,
+    1455,
+    1447,
+    1474,
+    1471,
+    1441
+   ]
+  },
+  {
+   "name": "S&P 500",
+   "value": "7,051",
+   "chg": "+0.07%",
+   "dir": "up",
+   "series": [
+    7619,
+    7592,
+    7562,
+    7417,
+    7341,
+    7324,
+    7176,
+    6910,
+    7237,
+    7201,
+    7183,
+    7297,
+    7345,
+    7404,
+    7401,
+    7406,
+    7297,
+    7223,
+    7257,
+    7258,
+    7047,
+    7051
+   ]
+  },
+  {
+   "name": "Nasdaq",
+   "value": "23,423",
+   "chg": "+0.38%",
+   "dir": "up",
+   "series": [
+    25466,
+    25366,
+    25136,
+    24510,
+    24328,
+    24430,
+    23879,
+    22618,
+    24090,
+    23734,
+    23586,
+    24130,
+    24479,
+    24800,
+    24689,
+    24773,
+    24187,
+    23826,
+    24026,
+    24063,
+    23334,
+    23423
+   ]
+  },
+  {
+   "name": "Dow",
+   "value": "49,072",
+   "chg": "−0.16%",
+   "dir": "down",
+   "series": [
+    52486,
+    52297,
+    52348,
+    51608,
+    50759,
+    50198,
+    49097,
+    48147,
+    49595,
+    50019,
+    50183,
+    50775,
+    50824,
+    50935,
+    51257,
+    51157,
+    50761,
+    50421,
+    50739,
+    50735,
+    49149,
+    49072
+   ]
+  },
+  {
+   "name": "Gold",
+   "sub": "Feb futures",
+   "value": "$3,751",
+   "chg": "+0.14%",
+   "dir": "up",
+   "series": [
+    4000,
+    3885,
+    3886,
+    3853,
+    3864,
+    3742,
+    3686,
+    3515,
+    3651,
+    3562,
+    3536,
+    3640,
+    3666,
+    3628,
+    3680,
+    3771,
+    3783,
+    3785,
+    3797,
+    3802,
+    3746,
+    3751
+   ]
+  },
+  {
+   "name": "10Y",
+   "sub": "Treasury yield",
+   "value": "4.88%",
+   "chg": "−5 bp",
+   "dir": "down",
+   "series": [
+    4.998,
+    5.103,
+    5.154,
+    5.121,
+    5.103,
+    5.066,
+    5.052,
+    4.912,
+    4.918,
+    4.904,
+    4.848,
+    4.936,
+    4.923,
+    5.054,
+    5.076,
+    5.076,
+    5.022,
+    5.004,
+    5.004,
+    4.937,
+    4.929,
+    4.881
+   ]
+  },
+  {
+   "name": "Brent",
+   "sub": "Front-month crude",
+   "value": "$83.04",
+   "chg": "−7.92%",
+   "dir": "down",
+   "series": [
+    92.76,
+    95.82,
+    95.84,
+    92.44,
+    93.14,
+    91.95,
+    91.98,
+    92.57,
+    89.37,
+    91.4,
+    94.61,
+    95.44,
+    95.66,
+    94.79,
+    95.33,
+    92.94,
+    91.63,
+    89.89,
+    90.75,
+    89.7,
+    90.18,
+    83.04
+   ]
+  },
+  {
+   "name": "Dollar",
+   "sub": "DXY index",
+   "value": "105.27",
+   "chg": "−0.38%",
+   "dir": "down",
+   "series": [
+    102.91,
+    103.17,
+    103.41,
+    103.55,
+    103.49,
+    103.86,
+    103.9,
+    103.81,
+    104.32,
+    103.81,
+    103.67,
+    104.01,
+    104.39,
+    104.72,
+    104.84,
+    105.04,
+    104.9,
+    104.64,
+    104.74,
+    104.65,
+    105.67,
+    105.27
+   ]
+  }
+ ],
+ "lead": {
+  "section": "ai",
+  "status": {
+   "kind": "new"
+  },
+  "kicker": "AI safety · Risk assessment",
+  "tier": "fact",
+  "basis": "Anthropic Risk Report updates (anthropic.com)",
+  "h": "Anthropic raises its automated AI research risk rating to “uncertain”",
+  "dek": "Anthropic published two updates to its August 2026 Risk Report on Thursday. It now assesses catastrophic risk from automated AI research and development as “uncertain”, up from “low”, meaning it “can no longer confidently say that the risk is low”, though it says calling it “medium” or “high” would be an overstatement.",
+  "body": [
+   "Anthropic said it has not fully automated AI R&D, but has “started to see some cases where models develop an improvement on their own from start to finish that’s good enough to be used directly in production.” It cited security as a central reason for the change, saying it does not think any frontier developer currently has strong enough measures to stop the most sophisticated threat actors from stealing model weights. On misalignment, it kept its rating at “low” but said the risk has increased since August, and that the update is not based on any internal incident.",
+   "Anthropic said it has delayed pretraining for its next frontier model until January while it improves weight security and alignment, and will delay further if it is not satisfied with progress. It has not paused smaller-scale R&D, experimental pretraining runs or post-training, and is testing a 14-day waiting period before new frontier models are used for capabilities research."
+  ],
+  "why": "Analysis: this is a lab’s own, partly subjective reassessment of its internal models, not an external finding. The stated delay to pretraining is the concrete operational consequence.",
+  "sources": [
+   {
+    "site": "Anthropic",
+    "href": "https://www.anthropic.com/news/risk-report-updates"
+   },
+   {
+    "site": "The Decoder",
+    "href": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/"
+   }
+  ]
+ },
+ "stories": [
+  {
+   "format": "standard",
+   "section": "ai",
+   "status": {
+    "kind": "new"
+   },
+   "kicker": "Chips · Export controls",
+   "tier": "fact",
+   "basis": "Huang’s prepared statement, published by The Verge; Axios",
+   "h": "Nvidia says it will keep ownership of AI systems it supplies to regional clouds",
+   "dek": "In remarks prepared for Thursday’s closed-door House Intelligence Committee hearing, CEO Jensen Huang said that for regional cloud providers Nvidia will “supply complete, integrated computer systems and retain ownership of them for their entire useful life,” with periodic physical inspections, GPU identity and location checks through Fleet Intelligence, and required disclosure of end users. He wrote: “A cloud provider cannot resell systems it does not own.”",
+   "why": "Huang wrote that “recent reporting appears to confirm that, regrettably, NVIDIA chips have been diverted to China.”",
+   "sources": [
+    {
+     "site": "The Verge",
+     "href": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
+    },
+    {
+     "site": "Axios",
+     "href": "https://www.axios.com/2026/12/10/nvidia-jensen-huang-congress-chip-diversion"
+    }
+   ]
+  },
+  {
+   "format": "brief",
+   "section": "ai",
+   "status": {
+    "kind": "new"
+   },
+   "kicker": "Research · Life sciences",
+   "tier": "fact",
+   "basis": "OpenAI announcement and CryoAnalysisBench preprint with Ligo Biosciences",
+   "h": "OpenAI reports GPT-6.2 Astra reconstructing protein maps from raw cryo-EM data",
+   "dek": "OpenAI said GPT-6.2 Astra reconstructed density maps from raw microscope movies and built atomic models, approaching or matching experts without specialized software such as RELION or Coot, and finishing some analyses in hours rather than weeks. The results come from CryoAnalysisBench, a 100-task benchmark OpenAI built with Ligo Biosciences.",
+   "sources": [
+    {
+     "site": "OpenAI",
+     "href": "https://openai.com/index/reconstructing-molecular-structures-with-ai/"
+    },
+    {
+     "site": "CryoAnalysisBench",
+     "href": "https://papers.ligo.bio/cryoanalysisbench"
+    }
+   ]
+  },
+  {
+   "format": "major",
+   "section": "crypto",
+   "status": {
+    "kind": "new"
+   },
+   "kicker": "Security · Hardware wallets",
+   "tier": "fact",
+   "basis": "Ledger support notice; Galaxy Research estimates via Decrypt",
+   "h": "Ledger warns of a Taproot flaw in older versions of its Bitcoin app",
+   "dek": "Ledger said that if a user has sent bitcoin from a Taproot (bc1p) address using a Ledger Bitcoin app older than 2.6.0, they should “treat the whole account as potentially at risk and move your funds today.”",
+   "body": [
+    "Ledger said recovery phrases are not affected, and that Native SegWit, nested SegWit, legacy and receive-only Taproot accounts are not at risk. It told users to update to Bitcoin app 2.6.0 first, then move Taproot funds, ideally to a new seed generated on the updated device. The flaw was flagged by researcher Robert Clarke, who said he had been helping people whose Taproot addresses were emptied.",
+    "Galaxy Research estimated the potential exposure at about 1,211 BTC across roughly 52,000 heavily used Taproot addresses, and said it found 22 addresses emptied between December 1 and December 10 in a way that fits the reports, holding about 1.1 BTC, per Decrypt. Galaxy said the issue is specific to Ledger’s Bitcoin app, not Taproot or Bitcoin itself."
+   ],
+   "why": "The fix shipped in November, but Ledger’s notice says funds on affected accounts remain potentially at risk until they are moved.",
+   "sources": [
+    {
+     "site": "Ledger Support",
+     "href": "https://support.ledger.com/article/Ledger-security-update-Bitcoin-Taproot"
+    },
+    {
+     "site": "Decrypt",
+     "href": "https://decrypt.co/384994/ledger-users-urged-to-move-taproot-bitcoin-after-researcher-flags-key-exposure-flaw"
+    }
+   ]
+  },
+  {
+   "format": "brief",
+   "section": "crypto",
+   "status": {
+    "kind": "update",
+    "changed": "Thursday brought $40.8 million of net outflows, ending three straight days of inflows."
+   },
+   "kicker": "ETFs · Flows",
+   "tier": "fact",
+   "basis": "Farside Investors daily flow table",
+   "h": "US spot bitcoin ETFs post $40.8 million of net outflows on Thursday",
+   "dek": "BlackRock’s IBIT took in $40.8 million, while Fidelity’s FBTC lost $41.2 million and Grayscale’s GBTC lost $31.3 million. Spot ether ETFs took in $19.1 million.",
+   "sources": [
+    {
+     "site": "Farside Investors (via X)",
+     "href": "https://x.com/FarsideUK/status/2131317676102353127"
+    }
+   ]
+  },
+  {
+   "format": "brief",
+   "section": "crypto",
+   "status": {
+    "kind": "new"
+   },
+   "kicker": "Regulation · Retirement",
+   "tier": "fact",
+   "basis": "Department of Labor final rule, Federal Register",
+   "h": "Labor Department finalizes a prudence safe harbor for 401(k) investment menus, effective February 16",
+   "dek": "The final rule sets six factors for fiduciaries selecting designated investment alternatives, including funds holding alternative assets, and says a fiduciary that follows the safe harbor is deemed to meet its ERISA duty of prudence. It takes an “asset- and investment strategy-neutral approach”; the rule’s discussion names cryptocurrencies such as Bitcoin among digital assets.",
+   "sources": [
+    {
+     "site": "Federal Register",
+     "href": "https://www.federalregister.gov/documents/full_text/html/2026/12/10/2026-25049.html"
+    }
+   ]
+  },
+  {
+   "format": "brief",
+   "section": "crypto",
+   "status": {
+    "kind": "new"
+   },
+   "kicker": "Tokenization · Exchanges",
+   "tier": "fact",
+   "basis": "Nasdaq press release",
+   "h": "Nasdaq plans a venue for issuer-sponsored tokenized stocks in Q2 2027",
+   "dek": "Nasdaq announced Latitude ATS, to be operated by its subsidiary LeveL Markets, which will introduce Nasdaq Equity Tokens. BNY and Payward are expected to serve as initial settlement counterparties. The launch is subject to regulatory approval.",
+   "sources": [
+    {
+     "site": "Nasdaq",
+     "href": "https://www.nasdaq.com/press-release/nasdaq-launch-issuer-centric-venue-tokenized-equities-2026-12-10"
+    }
+   ]
+  },
+  {
+   "format": "standard",
+   "section": "world",
+   "status": {
+    "kind": "new"
+   },
+   "kicker": "Markets · Oil",
+   "tier": "fact",
+   "basis": "Closing prices (CNBC); Reuters on oil",
+   "h": "US stocks fall about 3% on Thursday as oil drops to its lowest since August",
+   "dek": "The S&P 500 fell 2.91% to 7,046.57, the Nasdaq 3.03% to 23,334.34 and the Dow 3.13% to 49,148.59, its worst day since Nov. 5, as AI funding worries and inflation concerns weighed on markets, per CNBC. Nvidia closed down more than 5%. On Friday, Brent fell more than 5% to its lowest since August after a US House vote to curb the Iran war and Netanyahu’s ouster as Israel’s prime minister, Reuters reported.",
+   "why": "The House voted 213–208 on Thursday for H.Con.Res.126, directing the removal of US forces from hostilities with Iran, per the House Clerk.",
+   "sources": [
+    {
+     "site": "CNBC",
+     "href": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html"
+    },
+    {
+     "site": "Reuters (via Investing.com)",
+     "href": "https://www.investing.com/news/commodities-news/oil-falls-after-us-house-vote-to-curb-iran-war-netanyahu-ouster-5080882"
+    },
+    {
+     "site": "House Clerk",
+     "href": "https://clerk.house.gov/Votes/2026354"
+    }
+   ]
+  }
+ ],
+ "onX": [
+  {
+   "author": "Google DeepMind",
+   "handle": "GoogleDeepMind",
+   "href": "https://x.com/GoogleDeepMind/status/2131074195765227562",
+   "when": "12:10 PM ET Dec 10",
+   "label": "fact",
+   "why": "Announces two speech-to-text models, Gemini Transcribe 1 and Transcribe Live 1, for voice agents and long recordings."
+  },
+  {
+   "author": "Microsoft AI",
+   "handle": "MicrosoftAI",
+   "href": "https://x.com/MicrosoftAI/status/2131059553689280603",
+   "when": "11:12 AM ET Dec 10",
+   "label": "fact",
+   "why": "Says MAI Code 2.1 ranks sixth on the Artificial Analysis Coding Index and will come to GitHub Copilot and Microsoft Foundry."
+  },
+  {
+   "author": "Binance",
+   "handle": "binance",
+   "href": "https://x.com/binance/status/2131365549728817482",
+   "when": "7:28 AM ET Dec 11",
+   "label": "fact",
+   "why": "Launches a Post-Quantum Security Hub, saying there is no public evidence today’s quantum computers can break crypto signatures."
+  }
+ ],
+ "ahead": [
+  {
+   "when": "Mon Dec 21",
+   "what": "ICE’s USDC margin rule is set to take effect."
+  },
+  {
+   "when": "January",
+   "what": "Anthropic’s delayed start for pretraining its next frontier model, which it says it may push back further."
+  },
+  {
+   "when": "Wed Jan 13",
+   "what": "US December CPI (BLS)."
+  },
+  {
+   "when": "End of January",
+   "what": "Developers’ target for Bitcoin post-quantum signature proposals."
+  },
+  {
+   "when": "Tue Feb 16",
+   "what": "Labor Department 401(k) prudence safe harbor takes effect."
+  },
+  {
+   "when": "Q1 2027",
+   "what": "Nscale’s expected timing for closing Monarch financing and resuming work."
+  },
+  {
+   "when": "Q2 2027",
+   "what": "Nasdaq’s expected launch of Latitude ATS, subject to regulatory approval."
+  }
+ ],
+ "bottomLine": "Two AI companies set out limits on how they operate: Anthropic tied a delay in frontier pretraining to security and alignment work, and Nvidia tied a change in how it supplies regional clouds to chip diversion. In crypto, the week’s security focus moved from future quantum risk to a present flaw in older wallet software, while fund flows turned slightly negative after three days of inflows."
+}
