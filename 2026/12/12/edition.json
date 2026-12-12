@@ -1,0 +1,504 @@
+{
+ "date": "2026-12-12",
+ "label": "Saturday, December 12, 2026",
+ "no": 8,
+ "lede": "Washington set deadlines for AI-assisted cyber defense as attacks took state unemployment systems offline, and OpenAI released GPT-6.3 Astra. In crypto, developers floated a leaner post-quantum plan and bitcoin ETF outflows grew on Friday.",
+ "threeLines": [
+  "Trump ordered federal agencies to use AI tools to inventory their internet-facing systems within 30 days, as attacks that Maryland called AI-driven took unemployment systems offline in several states.",
+  "OpenAI released GPT-6.3 Astra, its new flagship model, which it says scores 67.3% on Terminal-Bench 4.1 and natively understands audio and video, at unchanged API prices.",
+  "US spot bitcoin ETFs lost $197.2 million on Friday but ended the week $571.3 million positive, and developers proposed Hashcover, a smaller post-quantum upgrade for Bitcoin that drops the “tripwire”."
+ ],
+ "updated": "Updated 9:37 AM ET",
+ "marketsAsOf": "Crypto Dec 12, 9:35 AM ET (CoinGecko, 30 days). Stocks, gold, 10Y, Brent, dollar: Fri Dec 11 close, ET (Yahoo Finance, 1 month).",
+ "markets": [
+  {
+   "name": "Bitcoin",
+   "value": "$48,065",
+   "chg": "+5.2%",
+   "dir": "up",
+   "span": "24h",
+   "series": [
+    71556,
+    68909,
+    65875,
+    64764,
+    65142,
+    64949,
+    63587,
+    63500,
+    61679,
+    60235,
+    60865,
+    62843,
+    60355,
+    58131,
+    60693,
+    59186,
+    59275,
+    59888,
+    59033,
+    61042,
+    59564,
+    52766,
+    51469,
+    42899,
+    45940,
+    46509,
+    46718,
+    50537,
+    47867,
+    45690,
+    48065
+   ]
+  },
+  {
+   "name": "Ether",
+   "value": "$1,473",
+   "chg": "+4.1%",
+   "dir": "up",
+   "span": "24h",
+   "series": [
+    2003,
+    1949,
+    1852,
+    1807,
+    1846,
+    1813,
+    1774,
+    1797,
+    1741,
+    1688,
+    1711,
+    1778,
+    1691,
+    1643,
+    1697,
+    1654,
+    1646,
+    1657,
+    1638,
+    1707,
+    1669,
+    1569,
+    1566,
+    1310,
+    1424,
+    1452,
+    1418,
+    1522,
+    1465,
+    1415,
+    1473
+   ]
+  },
+  {
+   "name": "S&P 500",
+   "value": "7,066",
+   "chg": "+0.28%",
+   "dir": "up",
+   "series": [
+    7619,
+    7592,
+    7562,
+    7417,
+    7341,
+    7324,
+    7176,
+    6910,
+    7237,
+    7201,
+    7183,
+    7297,
+    7345,
+    7404,
+    7401,
+    7406,
+    7297,
+    7223,
+    7257,
+    7258,
+    7047,
+    7066
+   ]
+  },
+  {
+   "name": "Nasdaq",
+   "value": "23,588",
+   "chg": "+1.09%",
+   "dir": "up",
+   "series": [
+    25466,
+    25366,
+    25136,
+    24510,
+    24328,
+    24430,
+    23879,
+    22618,
+    24090,
+    23734,
+    23586,
+    24130,
+    24479,
+    24800,
+    24689,
+    24773,
+    24187,
+    23826,
+    24026,
+    24063,
+    23334,
+    23588
+   ]
+  },
+  {
+   "name": "Dow",
+   "value": "48,994",
+   "chg": "−0.31%",
+   "dir": "down",
+   "series": [
+    52486,
+    52297,
+    52348,
+    51608,
+    50759,
+    50198,
+    49097,
+    48147,
+    49595,
+    50019,
+    50183,
+    50775,
+    50824,
+    50935,
+    51257,
+    51157,
+    50761,
+    50421,
+    50739,
+    50735,
+    49149,
+    48994
+   ]
+  },
+  {
+   "name": "Gold",
+   "sub": "Feb futures",
+   "value": "$3,744",
+   "chg": "−0.06%",
+   "dir": "down",
+   "series": [
+    4000,
+    3885,
+    3886,
+    3853,
+    3864,
+    3742,
+    3686,
+    3515,
+    3651,
+    3562,
+    3536,
+    3640,
+    3666,
+    3628,
+    3680,
+    3771,
+    3783,
+    3785,
+    3797,
+    3802,
+    3746,
+    3744
+   ]
+  },
+  {
+   "name": "10Y",
+   "sub": "Treasury yield",
+   "value": "4.88%",
+   "chg": "−5 bp",
+   "dir": "down",
+   "series": [
+    4.998,
+    5.103,
+    5.154,
+    5.121,
+    5.103,
+    5.066,
+    5.052,
+    4.912,
+    4.918,
+    4.904,
+    4.848,
+    4.936,
+    4.923,
+    5.054,
+    5.076,
+    5.076,
+    5.022,
+    5.004,
+    5.004,
+    4.937,
+    4.929,
+    4.883
+   ]
+  },
+  {
+   "name": "Brent",
+   "sub": "Front-month crude",
+   "value": "$84.77",
+   "chg": "−6.00%",
+   "dir": "down",
+   "series": [
+    92.76,
+    95.82,
+    95.84,
+    92.44,
+    93.14,
+    91.95,
+    91.98,
+    92.57,
+    89.37,
+    91.4,
+    94.61,
+    95.44,
+    95.66,
+    94.79,
+    95.33,
+    92.94,
+    91.63,
+    89.89,
+    90.75,
+    89.7,
+    90.18,
+    84.77
+   ]
+  },
+  {
+   "name": "Dollar",
+   "sub": "DXY index",
+   "value": "105.51",
+   "chg": "−0.15%",
+   "dir": "down",
+   "series": [
+    102.91,
+    103.17,
+    103.41,
+    103.55,
+    103.49,
+    103.86,
+    103.9,
+    103.81,
+    104.32,
+    103.81,
+    103.67,
+    104.01,
+    104.39,
+    104.72,
+    104.84,
+    105.04,
+    104.9,
+    104.64,
+    104.74,
+    104.65,
+    105.67,
+    105.51
+   ]
+  }
+ ],
+ "lead": {
+  "section": "ai",
+  "status": {
+   "kind": "new"
+  },
+  "kicker": "AI · Cybersecurity",
+  "tier": "fact",
+  "basis": "NSPM-19 (White House); Maryland governor’s office and labor department; CBS Baltimore; Axios",
+  "h": "Trump orders agencies to use AI for cyber defense as attacks knock state unemployment systems offline",
+  "dek": "A national security memorandum signed Friday directs every federal civilian agency to use “SI models and SI-enabled tools” to inventory its internet-facing systems within 30 days, assess their risks within 90 days and replace outdated systems within 12 months, subject to funding. The same day, Maryland Gov. Wes Moore declared a state of emergency over what his office called “AI-driven cybersecurity incidents”.",
+  "body": [
+   "Maryland took its unemployment portal, BEACON, offline on Tuesday and has no estimate for restoring it. The state labor department says roughly 90% of current claimants filed before the shutdown and will be paid this week, but new claims cannot be filed. CBS Baltimore reported that AI-powered attacks targeted at least 17 state unemployment systems over the past week, prompting several states to shut their portals.",
+   "The memorandum also orders a review of federal funding programs with a view to conditioning grants on minimum cybersecurity practices, a 90-day plan to replace systems that cannot be patched or secure them through a Zero Trust architecture, and policies offering conditional relief from civil penalties to companies that promptly disclose and fix cybersecurity deficiencies. Axios reported that at least nine government agencies have been hacked in the last month and that officials suspect China-backed hackers using AI tools; that attribution is reported, not confirmed."
+  ],
+  "why": "The memo attaches dates to two weeks of official warnings about AI-found vulnerabilities: the first agency inventories are due around January 10.",
+  "sources": [
+   {
+    "site": "The White House",
+    "href": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/"
+   },
+   {
+    "site": "Office of Governor Wes Moore",
+    "href": "https://governor.maryland.gov/news/press-releases/governor-moore-declares-state-emergency-protect-marylanders-against-recent-ai-driven-cyber-inc"
+   },
+   {
+    "site": "Maryland Department of Labor",
+    "href": "https://labor.maryland.gov/unemployment-insurance/beacon-cybersecurity-faqs.shtml"
+   },
+   {
+    "site": "CBS Baltimore",
+    "href": "https://www.cbsnews.com/baltimore/news/governor-wes-moore-marylands-response-unemployment-system-cyberattack/"
+   },
+   {
+    "site": "Axios",
+    "href": "https://www.axios.com/2026/12/11/trump-orders-agencies-ai-cyber-defense"
+   }
+  ]
+ },
+ "stories": [
+  {
+   "format": "standard",
+   "section": "ai",
+   "status": {
+    "kind": "new"
+   },
+   "kicker": "Models · OpenAI",
+   "tier": "fact",
+   "basis": "OpenAI announcement; benchmark figures are OpenAI’s own",
+   "h": "OpenAI releases GPT-6.3 Astra, its new flagship model",
+   "dek": "OpenAI says GPT-6.3 Astra scores 67.3% on Terminal-Bench 4.1, ahead of Claude Fable 5.2 (65.8%) and Gemini 4 Neon (61.2%), and for the first time natively understands audio and video. It is rolling out in ChatGPT, Codex and the API, with three times the usage of GPT-6.2 Astra for Plus, Pro and Business users and unchanged API prices of $8 per million input tokens and $40 per million output tokens.",
+   "why": "On OpenAI’s own table, Claude Fable 5.2 still scores higher on the Artificial Analysis Intelligence Index (64.8 against 64.0) and on FrontierCode-AA 2.0 (48.8% against 48.4%).",
+   "sources": [
+    {
+     "site": "OpenAI",
+     "href": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    }
+   ]
+  },
+  {
+   "format": "standard",
+   "section": "crypto",
+   "status": {
+    "kind": "update",
+    "changed": "A smaller alternative to the December 7 upgrade design was posted on Friday."
+   },
+   "kicker": "Protocol · Post-quantum",
+   "tier": "fact",
+   "basis": "Delving Bitcoin post and hashcover.org",
+   "h": "Developers propose Hashcover, a smaller post-quantum upgrade that drops the “tripwire”",
+   "dek": "James O’Beirne posted Hashcover on the Delving Bitcoin forum on Friday as a subset of the December 7 design by Antoine Poinsot and others. It would add only pay-to-merkle-root (P2MR) outputs and verification of SHRINCS hash-based signatures, which users could adopt opt-in, and leaves out the larger elliptic curve and the tripwire, which the authors call “a complex, novel design with unclear motivations” that approaches the “freeze/burn coins” debate.",
+   "why": "The authors write that they are “not aware of any substantiated evidence for an ECC break”; their roadmap ends with waiting for “more information / community consensus”.",
+   "sources": [
+    {
+     "site": "Delving Bitcoin",
+     "href": "https://delvingbitcoin.org/t/hashcover-safeguard-ecc-break-with-mimimal-change/3559"
+    },
+    {
+     "site": "Hashcover",
+     "href": "https://hashcover.org/"
+    }
+   ]
+  },
+  {
+   "format": "brief",
+   "section": "crypto",
+   "status": {
+    "kind": "new"
+   },
+   "kicker": "Custody · Post-quantum",
+   "tier": "fact",
+   "basis": "Coinbase blog",
+   "h": "Coinbase targets January 19 to move all the BTC it stores to keys never exposed on-chain",
+   "dek": "Coinbase said on Thursday it is migrating stored BTC from reusable wallets to single-use addresses whose public keys have never been revealed, rotating more wallets from December 16, and expects 85% of all assets it stores to be covered by the end of February 2027. It says customers need not act, large on-chain movements from its wallets are part of the upgrade, and the 100% goal depends on Prime and institutional client opt-outs and protocol readiness.",
+   "sources": [
+    {
+     "site": "Coinbase",
+     "href": "https://www.coinbase.com/blog/coinbases-product-readiness-for-post-quantum-and-other-cryptography-updates"
+    }
+   ]
+  },
+  {
+   "format": "brief",
+   "section": "crypto",
+   "status": {
+    "kind": "update",
+    "changed": "Outflows widened to $197.2 million on Friday from $40.8 million on Thursday."
+   },
+   "kicker": "ETFs · Flows",
+   "tier": "fact",
+   "basis": "Farside Investors daily and weekly flow tables",
+   "h": "US spot bitcoin ETFs lose $197.2 million on Friday but end the week $571.3 million positive",
+   "dek": "Fidelity’s FBTC lost $121.4 million and BlackRock’s IBIT $75.8 million on Friday. Over the week FBTC took in $606.1 million, while Grayscale’s GBTC lost $42.3 million. Spot ether ETFs posted $3.0 million of net outflows on Friday.",
+   "sources": [
+    {
+     "site": "Farside Investors (via X)",
+     "href": "https://x.com/FarsideUK/status/2131615826897981700"
+    },
+    {
+     "site": "Farside Investors weekly (via X)",
+     "href": "https://x.com/FarsideUK/status/2131675519271706768"
+    },
+    {
+     "site": "Farside Investors ether (via X)",
+     "href": "https://x.com/FarsideUK/status/2131615756995486073"
+    }
+   ]
+  },
+  {
+   "format": "brief",
+   "section": "crypto",
+   "status": {
+    "kind": "new"
+   },
+   "kicker": "Regulation · Stablecoins",
+   "tier": "fact",
+   "basis": "FDIC final rule, Federal Register",
+   "h": "FDIC finalizes its GENIUS Act rule for bank-issued stablecoins, effective January 18",
+   "dek": "The FDIC board approved on Thursday a final rule setting how the banks it supervises can apply to issue payment stablecoins through subsidiaries, with reserve, redemption, capital and custody standards. Deposits held as stablecoin reserves are insured only to the issuer, as corporate deposits up to $250,000 per bank, not to stablecoin holders on a pass-through basis, and the rule clarifies insurance for tokenized deposits.",
+   "sources": [
+    {
+     "site": "Federal Register",
+     "href": "https://www.federalregister.gov/documents/2026/12/14/2026-25361/approval-requirements-for-issuance-of-payment-stablecoins-by-subsidiaries-of-fdic-supervised-insured"
+    }
+   ]
+  }
+ ],
+ "onX": [
+  {
+   "author": "Google DeepMind",
+   "handle": "GoogleDeepMind",
+   "href": "https://x.com/GoogleDeepMind/status/2131403865073274908",
+   "when": "10:00 AM ET Dec 11",
+   "label": "fact",
+   "why": "Introduces CANOS-PST and CANOS-Switch, two physics-grounded models that reroute electricity around grid bottlenecks using existing hardware."
+  },
+  {
+   "author": "AI at Meta",
+   "handle": "AIatMeta",
+   "href": "https://x.com/AIatMeta/status/2131450635992412449",
+   "when": "1:06 PM ET Dec 11",
+   "label": "fact",
+   "why": "Introduces PSIVal, a benchmark that scores personal agents over months of simulated time across messaging, browsers, home systems and wearables."
+  }
+ ],
+ "ahead": [
+  {
+   "when": "Wed Dec 16",
+   "what": "Coinbase begins rotating additional BTC wallets."
+  },
+  {
+   "when": "Mon Dec 21",
+   "what": "ICE’s USDC margin rule is set to take effect."
+  },
+  {
+   "when": "Sun Jan 10",
+   "what": "30-day deadline for federal agencies’ inventories of internet-facing systems under NSPM-19."
+  },
+  {
+   "when": "Wed Jan 13",
+   "what": "US December CPI (BLS)."
+  },
+  {
+   "when": "Mon Jan 18",
+   "what": "FDIC GENIUS Act rule takes effect."
+  },
+  {
+   "when": "Tue Jan 19",
+   "what": "Coinbase’s target for all stored BTC on single-use keys."
+  },
+  {
+   "when": "End of January",
+   "what": "Developers’ target for Bitcoin post-quantum signature proposals."
+  }
+ ],
+ "bottomLine": "Three groups set dates this week for hardening systems against AI-era attacks: Washington for its agencies, Coinbase for its custody wallets and Bitcoin developers for draft signature proposals by the end of January. None of the official statements has yet named the algorithm behind the AI-found cryptography weaknesses first disclosed on December 2."
+}
