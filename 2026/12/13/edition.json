@@ -1,0 +1,483 @@
+{
+ "date": "2026-12-13",
+ "label": "Sunday, December 13, 2026",
+ "no": 9,
+ "lede": "Meta published an AI model that reconstructs rough video, sound and words from brain scans. In crypto, a widely watched sentiment gauge set its longest extreme-fear streak on record, and Brussels moved to cut KuCoin off from the EU.",
+ "threeLines": [
+  "Meta published Brain Perception Decoder, a model that reconstructs aspects of the video, sound and words people watched from fMRI scans, and says it beat eight existing decoders on 16 of 17 measures.",
+  "Alternative.me’s Crypto Fear & Greed Index has stayed below 10 for 10 straight days, its longest such run in data back to February 2018, while bitcoin traded at $47,909 on Sunday morning.",
+  "The European Commission has proposed a transaction ban on KuCoin in its 22nd Russia sanctions package, Reuters reported, and KuCoin called the measure “unfounded and unfair”."
+ ],
+ "updated": "Updated 9:29 AM ET",
+ "marketsAsOf": "Crypto Dec 13, 9:27 AM ET (CoinGecko, 30 days). Stocks, gold, 10Y, Brent, dollar: Fri Dec 11 close, ET (Yahoo Finance, 1 month).",
+ "markets": [
+  {
+   "name": "Bitcoin",
+   "value": "$47,909",
+   "chg": "+0.2%",
+   "dir": "up",
+   "span": "24h",
+   "series": [
+    68909,
+    66787,
+    65425,
+    64131,
+    65079,
+    63874,
+    63978,
+    61818,
+    60512,
+    60664,
+    63697,
+    59953,
+    58013,
+    60810,
+    61432,
+    59060,
+    59640,
+    59120,
+    60591,
+    59782,
+    52451,
+    51908,
+    42240,
+    46031,
+    46596,
+    47628,
+    49578,
+    48149,
+    46557,
+    47804,
+    47909
+   ]
+  },
+  {
+   "name": "Ether",
+   "value": "$1,481",
+   "chg": "+1.0%",
+   "dir": "up",
+   "span": "24h",
+   "series": [
+    1949,
+    1892,
+    1831,
+    1802,
+    1828,
+    1789,
+    1811,
+    1752,
+    1701,
+    1701,
+    1805,
+    1688,
+    1630,
+    1702,
+    1724,
+    1640,
+    1653,
+    1639,
+    1702,
+    1678,
+    1547,
+    1581,
+    1294,
+    1417,
+    1455,
+    1447,
+    1474,
+    1471,
+    1443,
+    1467,
+    1481
+   ]
+  },
+  {
+   "name": "S&P 500",
+   "value": "7,066",
+   "chg": "+0.28%",
+   "dir": "up",
+   "series": [
+    7619,
+    7592,
+    7562,
+    7417,
+    7341,
+    7324,
+    7176,
+    6910,
+    7237,
+    7201,
+    7183,
+    7297,
+    7345,
+    7404,
+    7401,
+    7406,
+    7297,
+    7223,
+    7257,
+    7258,
+    7047,
+    7066
+   ]
+  },
+  {
+   "name": "Nasdaq",
+   "value": "23,588",
+   "chg": "+1.09%",
+   "dir": "up",
+   "series": [
+    25466,
+    25366,
+    25136,
+    24510,
+    24328,
+    24430,
+    23879,
+    22618,
+    24090,
+    23734,
+    23586,
+    24130,
+    24479,
+    24800,
+    24689,
+    24773,
+    24187,
+    23826,
+    24026,
+    24063,
+    23334,
+    23588
+   ]
+  },
+  {
+   "name": "Dow",
+   "value": "48,994",
+   "chg": "−0.31%",
+   "dir": "down",
+   "series": [
+    52486,
+    52297,
+    52348,
+    51608,
+    50759,
+    50198,
+    49097,
+    48147,
+    49595,
+    50019,
+    50183,
+    50775,
+    50824,
+    50935,
+    51257,
+    51157,
+    50761,
+    50421,
+    50739,
+    50735,
+    49149,
+    48994
+   ]
+  },
+  {
+   "name": "Gold",
+   "sub": "Feb futures",
+   "value": "$3,744",
+   "chg": "−0.06%",
+   "dir": "down",
+   "series": [
+    4000,
+    3885,
+    3886,
+    3853,
+    3864,
+    3742,
+    3686,
+    3515,
+    3651,
+    3562,
+    3536,
+    3640,
+    3666,
+    3628,
+    3680,
+    3771,
+    3783,
+    3785,
+    3797,
+    3802,
+    3746,
+    3744
+   ]
+  },
+  {
+   "name": "10Y",
+   "sub": "Treasury yield",
+   "value": "4.88%",
+   "chg": "−5 bp",
+   "dir": "down",
+   "series": [
+    4.998,
+    5.103,
+    5.154,
+    5.121,
+    5.103,
+    5.066,
+    5.052,
+    4.912,
+    4.918,
+    4.904,
+    4.848,
+    4.936,
+    4.923,
+    5.054,
+    5.076,
+    5.076,
+    5.022,
+    5.004,
+    5.004,
+    4.937,
+    4.929,
+    4.883
+   ]
+  },
+  {
+   "name": "Brent",
+   "sub": "Front-month crude",
+   "value": "$83.04",
+   "chg": "−7.92%",
+   "dir": "down",
+   "series": [
+    92.76,
+    95.82,
+    95.84,
+    92.44,
+    93.14,
+    91.95,
+    91.98,
+    92.57,
+    89.37,
+    91.4,
+    94.61,
+    95.44,
+    95.66,
+    94.79,
+    95.33,
+    92.94,
+    91.63,
+    89.89,
+    90.75,
+    89.7,
+    90.18,
+    83.04
+   ]
+  },
+  {
+   "name": "Dollar",
+   "sub": "DXY index",
+   "value": "105.51",
+   "chg": "−0.15%",
+   "dir": "down",
+   "series": [
+    102.91,
+    103.17,
+    103.41,
+    103.55,
+    103.49,
+    103.86,
+    103.9,
+    103.81,
+    104.32,
+    103.81,
+    103.67,
+    104.01,
+    104.39,
+    104.72,
+    104.84,
+    105.04,
+    104.9,
+    104.64,
+    104.74,
+    104.65,
+    105.67,
+    105.51
+   ]
+  }
+ ],
+ "lead": {
+  "section": "ai",
+  "status": {
+   "kind": "new"
+  },
+  "kicker": "AI · Neuroscience",
+  "tier": "fact",
+  "basis": "Meta’s project page and code repository",
+  "h": "Meta’s AI reconstructs rough video, sound and words from brain scans",
+  "dek": "Meta published Brain Perception Decoder this week, a model that reconstructs aspects of what four volunteers saw and heard while watching movies in an fMRI scanner. Meta says it outperformed eight existing brain decoders on 16 of 17 measures, on familiar shows and on films left out of training.",
+  "body": [
+   "Each of the four volunteers watched 65 hours of video in the scanner. Meta fine-tuned its Universal Brain Model, which it says was trained on 113,000 hours of brain activity and released earlier the same week, and added video, audio and text generation modules that produce 30-second reconstructions. Reconstructions are scored against the original clips in a shared latent space rather than frame by frame.",
+   "Decoding one brain area at a time, Meta reports that video, sound and language are represented in distinct but overlapping regions. A code repository is published under facebookresearch on GitHub."
+  ],
+  "why": "My read: the results come from four people, each scanned for 65 hours, and are scored on shared concepts, so this is a laboratory research tool rather than a general way to read perception from any brain.",
+  "sources": [
+   {
+    "site": "Meta AI (project page)",
+    "href": "https://aidemos.atmeta.com/brain-perception-decoder/"
+   },
+   {
+    "site": "GitHub (facebookresearch)",
+    "href": "https://github.com/facebookresearch/brain-perception-decoder"
+   }
+  ]
+ },
+ "stories": [
+  {
+   "format": "standard",
+   "section": "crypto",
+   "status": {
+    "kind": "new"
+   },
+   "kicker": "Bitcoin · Sentiment data",
+   "tier": "fact",
+   "basis": "Alternative.me index history; Glassnode",
+   "h": "Crypto Fear & Greed Index logs its longest extreme-fear streak on record",
+   "dek": "Alternative.me’s index has read below 10 every day from December 4 to December 13, including 5 on three consecutive days; no earlier run below 10 in its history back to February 2018 lasted that long. Glassnode said on Saturday that bitcoin holders carried $355 billion of unrealized losses, the most ever in dollar terms, after touching $460 billion at the December 5 low.",
+   "why": "The index is a composite of volatility, momentum, social and search data, so it measures mood, not flows; it sits at a record low in a week when bitcoin itself was little changed.",
+   "sources": [
+    {
+     "site": "Alternative.me (index data)",
+     "href": "https://api.alternative.me/fng/?limit=0&format=csv"
+    },
+    {
+     "site": "Glassnode on X",
+     "href": "https://x.com/glassnode/status/2131813733886558521"
+    }
+   ],
+   "chart": {
+    "kind": "bars",
+    "title": "Crypto Fear & Greed Index, daily, last 30 days",
+    "values": [
+     13,
+     10,
+     10,
+     12,
+     11,
+     10,
+     12,
+     12,
+     11,
+     11,
+     11,
+     13,
+     11,
+     12,
+     10,
+     11,
+     19,
+     12,
+     12,
+     13,
+     6,
+     9,
+     8,
+     6,
+     7,
+     5,
+     5,
+     5,
+     7,
+     7
+    ],
+    "start": "Nov 14",
+    "end": "Dec 13",
+    "floor": 0,
+    "ceiling": 50,
+    "ticks": [
+     0,
+     25,
+     50
+    ],
+    "fmt": "plain",
+    "mark": {
+     "at": 20,
+     "label": "Below 10 from Dec 4"
+    },
+    "source": "Alternative.me"
+   }
+  },
+  {
+   "format": "standard",
+   "section": "crypto",
+   "status": {
+    "kind": "new"
+   },
+   "kicker": "Crypto · Sanctions",
+   "tier": "reported",
+   "basis": "Reuters, from the proposal document; KuCoin’s own statement",
+   "h": "EU proposes a transaction ban on KuCoin in its next Russia sanctions package",
+   "dek": "The European Commission listed KuCoin among 17 banks, payment and crypto firms it says have been “significantly frustrating” sanctions against Russia, Reuters reported from the proposal document. The package also names Canadian crypto firms Cryptomus and Heleket, and needs unanimous approval from EU member states.",
+   "why": "KuCoin said it “strongly” disagrees, calling the measure “unfounded and unfair”, and says it screens all users and transfers against EU sanctions lists. The EU sanctioned exchange HTX in July.",
+   "sources": [
+    {
+     "site": "Reuters via Investing.com",
+     "href": "https://www.investing.com/news/economy-news/eu-proposes-ban-on-crypto-exchangekucoin-in-russia-sanctions-package-document-shows-5080054"
+    },
+    {
+     "site": "KuCoin statement",
+     "href": "https://www.kucoin.com/announcement/en-kucoin-global-statement-on-the-proposed-eu-transaction-ban"
+    }
+   ]
+  },
+  {
+   "format": "brief",
+   "section": "crypto",
+   "status": {
+    "kind": "new"
+   },
+   "kicker": "Crypto · Network incident",
+   "tier": "fact",
+   "basis": "Upbit notice; Conflux statement as reported by crypto.news",
+   "h": "Korean exchanges halt Conflux transfers as its network stalls",
+   "dek": "Upbit, Bithumb and Coinone suspended CFX deposits and withdrawals after Conflux block production turned abnormal at about 5:30 PM ET on Saturday. The Conflux team said it had found no large-scale abnormal token issuance or malicious attack and is preparing an emergency hard fork; it has not said when normal operation will resume.",
+   "sources": [
+    {
+     "site": "Upbit notice",
+     "href": "https://www.upbit.com/service_center/notice?id=792574a9-ab48-4e1b-bbe0-70a4466d7bb3&view=share"
+    },
+    {
+     "site": "crypto.news",
+     "href": "https://crypto.news/upbit-bithumb-cfx-transfer-suspension-conflux-emergency-hard-fork/"
+    }
+   ]
+  }
+ ],
+ "ahead": [
+  {
+   "when": "Tue Dec 15",
+   "what": "US November producer prices (BLS), 8:30 AM ET."
+  },
+  {
+   "when": "Wed Dec 16",
+   "what": "Coinbase begins rotating additional BTC wallets."
+  },
+  {
+   "when": "Mon Dec 21",
+   "what": "ICE’s USDC margin rule is set to take effect."
+  },
+  {
+   "when": "Sun Jan 10",
+   "what": "30-day deadline for federal agencies’ inventories of internet-facing systems under NSPM-19."
+  },
+  {
+   "when": "Tue Jan 19",
+   "what": "Coinbase’s target for all stored BTC on single-use keys."
+  },
+  {
+   "when": "End of January",
+   "what": "Developers’ target for Bitcoin post-quantum signature proposals."
+  }
+ ],
+ "bottomLine": "Sunday’s primary-source news was thin, and the largest moves were in measurements rather than events: crypto sentiment and unrealized-loss gauges sat at records while bitcoin rose 0.2% in 24 hours. The week brings US producer prices on Tuesday and the start of Coinbase’s next wallet rotation on Wednesday."
+}
