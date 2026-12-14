@@ -1,0 +1,470 @@
+{
+ "date": "2026-12-14",
+ "label": "Monday, December 14, 2026",
+ "no": 10,
+ "lede": "OpenAI published claimed proofs of the Riemann hypothesis and other long-open conjectures, and two mathematicians’ independent machine checks of its formal proof passed. In crypto, bitcoin posted its first weekly gain in ten weeks, and UK MPs opened an inquiry into stablecoins and tokenisation.",
+ "threeLines": [
+  "OpenAI posted 12 AI-written manuscripts claiming proofs of the extended Riemann hypothesis, Schanuel’s conjecture and the abc conjecture, and independent checks of its formal Riemann proof passed.",
+  "Bitcoin posted its first weekly gain since early October, a weekly close of $47,587 on Sunday after nine straight losing weeks, then traded at $46,812 on Monday morning.",
+  "The House of Commons Treasury Committee opened an inquiry into stablecoins, tokenisation and a digital pound, taking evidence until January 25."
+ ],
+ "updated": "Updated 10:05 AM ET",
+ "marketsAsOf": "Crypto Dec 14, 9:34 AM ET (CoinGecko, 30 days). Stocks, gold, 10Y, Brent, dollar: Mon Dec 14, early trading, ET (Yahoo Finance, 1 month).",
+ "markets": [
+  {
+   "name": "Bitcoin",
+   "value": "$46,812",
+   "chg": "−2.4%",
+   "dir": "down",
+   "span": "24h",
+   "series": [
+    65875,
+    64764,
+    65142,
+    64949,
+    63587,
+    63500,
+    61679,
+    60235,
+    60865,
+    62843,
+    60355,
+    58131,
+    60693,
+    59186,
+    59275,
+    59888,
+    59033,
+    61042,
+    59564,
+    52766,
+    51469,
+    42899,
+    45940,
+    46509,
+    46718,
+    50537,
+    47867,
+    45690,
+    48004,
+    47951,
+    46812
+   ]
+  },
+  {
+   "name": "Ether",
+   "value": "$1,457",
+   "chg": "−1.6%",
+   "dir": "down",
+   "span": "24h",
+   "series": [
+    1852,
+    1807,
+    1846,
+    1813,
+    1774,
+    1797,
+    1741,
+    1688,
+    1711,
+    1778,
+    1691,
+    1643,
+    1697,
+    1654,
+    1646,
+    1657,
+    1638,
+    1707,
+    1669,
+    1569,
+    1566,
+    1310,
+    1424,
+    1452,
+    1418,
+    1522,
+    1465,
+    1415,
+    1471,
+    1481,
+    1457
+   ]
+  },
+  {
+   "name": "S&P 500",
+   "value": "7,105",
+   "chg": "+0.55%",
+   "dir": "up",
+   "series": [
+    7592,
+    7562,
+    7417,
+    7341,
+    7324,
+    7176,
+    6910,
+    7237,
+    7201,
+    7183,
+    7297,
+    7345,
+    7404,
+    7401,
+    7406,
+    7297,
+    7223,
+    7257,
+    7258,
+    7047,
+    7066,
+    7105
+   ]
+  },
+  {
+   "name": "Nasdaq",
+   "value": "23,768",
+   "chg": "+0.76%",
+   "dir": "up",
+   "series": [
+    25366,
+    25136,
+    24510,
+    24328,
+    24430,
+    23879,
+    22618,
+    24090,
+    23734,
+    23586,
+    24130,
+    24479,
+    24800,
+    24689,
+    24773,
+    24187,
+    23826,
+    24026,
+    24063,
+    23334,
+    23588,
+    23768
+   ]
+  },
+  {
+   "name": "Dow",
+   "value": "49,020",
+   "chg": "+0.05%",
+   "dir": "up",
+   "series": [
+    52297,
+    52348,
+    51608,
+    50759,
+    50198,
+    49097,
+    48147,
+    49595,
+    50019,
+    50183,
+    50775,
+    50824,
+    50935,
+    51257,
+    51157,
+    50761,
+    50421,
+    50739,
+    50735,
+    49149,
+    48994,
+    49020
+   ]
+  },
+  {
+   "name": "Gold",
+   "sub": "Feb futures",
+   "value": "$3,720",
+   "chg": "−0.64%",
+   "dir": "down",
+   "series": [
+    3885,
+    3886,
+    3853,
+    3864,
+    3742,
+    3686,
+    3515,
+    3651,
+    3562,
+    3536,
+    3640,
+    3666,
+    3628,
+    3680,
+    3771,
+    3783,
+    3785,
+    3797,
+    3802,
+    3746,
+    3744,
+    3720
+   ]
+  },
+  {
+   "name": "10Y",
+   "sub": "Treasury yield",
+   "value": "4.87%",
+   "chg": "−1 bp",
+   "dir": "down",
+   "series": [
+    5.103,
+    5.154,
+    5.121,
+    5.103,
+    5.066,
+    5.052,
+    4.912,
+    4.918,
+    4.904,
+    4.848,
+    4.936,
+    4.923,
+    5.054,
+    5.076,
+    5.076,
+    5.022,
+    5.004,
+    5.004,
+    4.937,
+    4.929,
+    4.883,
+    4.871
+   ]
+  },
+  {
+   "name": "Brent",
+   "sub": "Front-month crude",
+   "value": "$85.12",
+   "chg": "+0.41%",
+   "dir": "up",
+   "series": [
+    95.82,
+    95.84,
+    92.44,
+    93.14,
+    91.95,
+    91.98,
+    92.57,
+    89.37,
+    91.4,
+    94.61,
+    95.44,
+    95.66,
+    94.79,
+    95.33,
+    92.94,
+    91.63,
+    89.89,
+    90.75,
+    89.7,
+    90.18,
+    84.77,
+    85.12
+   ]
+  },
+  {
+   "name": "Dollar",
+   "sub": "DXY index",
+   "value": "105.73",
+   "chg": "+0.21%",
+   "dir": "up",
+   "series": [
+    103.17,
+    103.41,
+    103.55,
+    103.49,
+    103.86,
+    103.9,
+    103.81,
+    104.32,
+    103.81,
+    103.67,
+    104.01,
+    104.39,
+    104.72,
+    104.84,
+    105.04,
+    104.9,
+    104.64,
+    104.74,
+    104.65,
+    105.67,
+    105.51,
+    105.73
+   ]
+  }
+ ],
+ "lead": {
+  "section": "ai",
+  "status": {
+   "kind": "new"
+  },
+  "kicker": "AI · Mathematics",
+  "tier": "fact",
+  "basis": "OpenAI’s repository; independent check pages by Michael Rubinstein (Waterloo) and Andrew Sutherland (MIT)",
+  "h": "OpenAI claims a proof of the Riemann hypothesis, and independent machine checks of it pass",
+  "dek": "On Saturday OpenAI added 12 AI-written manuscripts to its public math repository, claiming proofs of the extended Riemann hypothesis for Dedekind zeta functions, Schanuel’s conjecture and an explicit bound in the abc conjecture. The Riemann paper, 145 pages, ships with a formal proof in the Lean proof assistant.",
+  "body": [
+   "Michael Rubinstein of the University of Waterloo reports that all 1,083 Lean modules, about 200,000 lines resting only on the Mathlib library, compile without errors, depend only on Lean’s three standard axioms, and were accepted by five independent proof checkers. Andrew Sutherland of MIT reports that every check he ran also passed. Both ran their checks with AI coding tools.",
+   "OpenAI says the work grew out of tensor geometry results it published on November 24. Its own note says Levent Alpöge announced on December 7 that he and a colleague had used Claude to obtain results on some of the same problems."
+  ],
+  "why": "Both checkers stress the limit: the machine checks show the Lean statements follow from Lean’s axioms, and confirming that those statements say what the conjectures say is a separate task. My read: until mathematicians finish reading the papers, these are formally checked claims, not accepted results.",
+  "sources": [
+   {
+    "site": "OpenAI (openai/math, history)",
+    "href": "https://github.com/openai/math/blob/main/history.md"
+   },
+   {
+    "site": "Rubinstein’s check (Waterloo)",
+    "href": "https://mrubinst.github.io/openai-erh-lean-check/"
+   },
+   {
+    "site": "Sutherland’s check (MIT)",
+    "href": "https://math.mit.edu/~drew/erh/"
+   }
+  ]
+ },
+ "stories": [
+  {
+   "format": "brief",
+   "section": "ai",
+   "status": {
+    "kind": "new"
+   },
+   "kicker": "AI · Chips and export controls",
+   "tier": "reported",
+   "basis": "The Washington Post",
+   "h": "Senators plan to press Lutnick for a crackdown on Nvidia chip exports",
+   "dek": "A bipartisan group of senators plans to call on Commerce Secretary Howard Lutnick to launch an immediate crackdown on exports of powerful Nvidia AI chips, The Washington Post reported on Monday. Lutnick testifies before the Senate Banking Committee on Thursday.",
+   "sources": [
+    {
+     "site": "The Washington Post",
+     "href": "https://www.washingtonpost.com/technology/2026/12/14/senators-will-demand-lutnick-launch-crackdown-nvidia-chip-exports/"
+    }
+   ]
+  },
+  {
+   "format": "standard",
+   "section": "crypto",
+   "status": {
+    "kind": "new"
+   },
+   "kicker": "Bitcoin · Market data",
+   "tier": "fact",
+   "basis": "CoinMarketCap weekly closes, as reported by Cointelegraph; CoinGecko daily prices",
+   "h": "Bitcoin ends a nine-week losing streak",
+   "dek": "Bitcoin’s weekly close on Sunday, $47,587, was above its weekly open of $46,409, its first weekly gain since the week ending October 4, according to CoinMarketCap data. The coin lost 46% over the nine losing weeks; a streak that long has happened only once before.",
+   "why": "The gain was small and did not hold into Monday: bitcoin was down 2.4% over 24 hours by 9:34 AM ET.",
+   "sources": [
+    {
+     "site": "Cointelegraph (CoinMarketCap data)",
+     "href": "https://cointelegraph.com/news/what-happened-in-crypto-today"
+    }
+   ],
+   "chart": {
+    "title": "Bitcoin, daily, last 30 days",
+    "values": [
+     65875,
+     64764,
+     65142,
+     64949,
+     63587,
+     63500,
+     61679,
+     60235,
+     60865,
+     62843,
+     60355,
+     58131,
+     60693,
+     59186,
+     59275,
+     59888,
+     59033,
+     61042,
+     59564,
+     52766,
+     51469,
+     42899,
+     45940,
+     46509,
+     46718,
+     50537,
+     47867,
+     45690,
+     48004,
+     47951,
+     46812
+    ],
+    "start": "Nov 14",
+    "end": "Dec 14",
+    "floor": 40000,
+    "ceiling": 70000,
+    "ticks": [
+     40000,
+     55000,
+     70000
+    ],
+    "fmt": "usd-k",
+    "source": "CoinGecko"
+   }
+  },
+  {
+   "format": "brief",
+   "section": "crypto",
+   "status": {
+    "kind": "new"
+   },
+   "kicker": "Crypto · UK regulation",
+   "tier": "fact",
+   "basis": "House of Commons Treasury Committee announcement",
+   "h": "UK MPs open an inquiry into stablecoins, tokenisation and a digital pound",
+   "dek": "The Treasury Committee will examine how stablecoins are used, whether a digital pound is still needed, and how advances in finding cryptographic weaknesses could affect stablecoins, ahead of the UK’s crypto regime expected in 2027. Written evidence is due by 10 PM UK time on January 25, 2027.",
+   "sources": [
+    {
+     "site": "UK Parliament (Treasury Committee)",
+     "href": "https://committees.parliament.uk/committee/158/treasury-committee/news/219771/stablecoins-tokenisation-and-the-digital-pound-new-inquiry-on-digital-assets-in-financial-services-launches/"
+    }
+   ]
+  }
+ ],
+ "ahead": [
+  {
+   "when": "Tue Dec 15",
+   "what": "US November producer prices (BLS), 8:30 AM ET."
+  },
+  {
+   "when": "Wed Dec 16",
+   "what": "Coinbase begins rotating additional BTC wallets."
+  },
+  {
+   "when": "Thu Dec 17",
+   "what": "Commerce Secretary Lutnick testifies to the Senate Banking Committee."
+  },
+  {
+   "when": "Mon Dec 21",
+   "what": "ICE’s USDC margin rule is set to take effect."
+  },
+  {
+   "when": "Mon Jan 25",
+   "what": "Deadline for evidence to the UK Treasury Committee’s digital assets inquiry."
+  },
+  {
+   "when": "End of January",
+   "what": "Developers’ target for Bitcoin post-quantum signature proposals."
+  }
+ ],
+ "bottomLine": "The weekend’s largest development came from a code repository, not a launch event: formal proofs can now be checked by outside researchers within hours of release, while human review takes far longer. The week’s calendar is US producer prices on Tuesday, Coinbase’s next wallet rotation on Wednesday and Lutnick’s Senate testimony on Thursday."
+}
