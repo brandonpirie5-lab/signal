@@ -1,0 +1,461 @@
+{
+ "date": "2026-12-15",
+ "label": "Tuesday, December 15, 2026",
+ "no": 11,
+ "lede": "Nvidia has paused shipments to China of several AI chips it is allowed to sell there, Reuters reported, citing two people familiar with the matter. In crypto, the OCC opened applications for federal stablecoin licences, and France’s central bank and Euroclear launched tokenised commercial paper.",
+ "threeLines": [
+  "Nvidia told Chinese customers it is suspending shipments of four export-compliant AI chips, including the L20, RTX Pro 5000 and RTX Pro 6000D, according to two people who spoke to Reuters.",
+  "The OCC began accepting licence applications and waiver requests from payment stablecoin issuers ahead of the GENIUS Act’s January 18 effective date.",
+  "Bitcoin traded at $45,200 at 9:26 AM ET, down 3.5% in 24 hours, with ether at $1,389."
+ ],
+ "updated": "Updated 9:30 AM ET",
+ "marketsAsOf": "Crypto Dec 15, 9:26 AM ET (CoinGecko, 30 days). Stocks, gold, 10Y, Brent, dollar: Mon Dec 14 close, ET (Yahoo Finance, 1 month).",
+ "markets": [
+  {
+   "name": "Bitcoin",
+   "value": "$45,200",
+   "chg": "−3.5%",
+   "dir": "down",
+   "span": "24h",
+   "series": [
+    64764,
+    64131,
+    65079,
+    63874,
+    63978,
+    61818,
+    60512,
+    60664,
+    63697,
+    59953,
+    58013,
+    60810,
+    61432,
+    59060,
+    59640,
+    59120,
+    60591,
+    59782,
+    52451,
+    51908,
+    42240,
+    46031,
+    46596,
+    47628,
+    49578,
+    48149,
+    46557,
+    47804,
+    47856,
+    46854,
+    45200
+   ]
+  },
+  {
+   "name": "Ether",
+   "value": "$1,389",
+   "chg": "−4.3%",
+   "dir": "down",
+   "span": "24h",
+   "series": [
+    1807,
+    1802,
+    1828,
+    1789,
+    1811,
+    1752,
+    1701,
+    1701,
+    1805,
+    1688,
+    1630,
+    1702,
+    1724,
+    1640,
+    1653,
+    1639,
+    1702,
+    1678,
+    1547,
+    1581,
+    1294,
+    1417,
+    1455,
+    1447,
+    1474,
+    1471,
+    1443,
+    1467,
+    1480,
+    1452,
+    1389
+   ]
+  },
+  {
+   "name": "S&P 500",
+   "value": "6,985",
+   "chg": "−1.15%",
+   "dir": "down",
+   "series": [
+    7592,
+    7562,
+    7417,
+    7341,
+    7324,
+    7176,
+    6910,
+    7237,
+    7201,
+    7183,
+    7297,
+    7345,
+    7404,
+    7401,
+    7406,
+    7297,
+    7223,
+    7257,
+    7258,
+    7047,
+    7066,
+    6985
+   ]
+  },
+  {
+   "name": "Nasdaq",
+   "value": "23,309",
+   "chg": "−1.18%",
+   "dir": "down",
+   "series": [
+    25366,
+    25136,
+    24510,
+    24328,
+    24430,
+    23879,
+    22618,
+    24090,
+    23734,
+    23586,
+    24130,
+    24479,
+    24800,
+    24689,
+    24773,
+    24187,
+    23826,
+    24026,
+    24063,
+    23334,
+    23588,
+    23309
+   ]
+  },
+  {
+   "name": "Dow",
+   "value": "48,500",
+   "chg": "−1.01%",
+   "dir": "down",
+   "series": [
+    52297,
+    52348,
+    51608,
+    50759,
+    50198,
+    49097,
+    48147,
+    49595,
+    50019,
+    50183,
+    50775,
+    50824,
+    50935,
+    51257,
+    51157,
+    50761,
+    50421,
+    50739,
+    50735,
+    49149,
+    48994,
+    48500
+   ]
+  },
+  {
+   "name": "Gold",
+   "sub": "Feb futures",
+   "value": "$3,703",
+   "chg": "+0.37%",
+   "dir": "up",
+   "series": [
+    3886,
+    3853,
+    3864,
+    3742,
+    3686,
+    3515,
+    3651,
+    3562,
+    3536,
+    3640,
+    3666,
+    3628,
+    3680,
+    3771,
+    3783,
+    3785,
+    3797,
+    3802,
+    3746,
+    3744,
+    3690,
+    3703
+   ]
+  },
+  {
+   "name": "10Y",
+   "sub": "Treasury yield",
+   "value": "4.87%",
+   "chg": "+1 bp",
+   "dir": "up",
+   "series": [
+    5.154,
+    5.121,
+    5.103,
+    5.066,
+    5.052,
+    4.912,
+    4.918,
+    4.904,
+    4.848,
+    4.936,
+    4.923,
+    5.054,
+    5.076,
+    5.076,
+    5.022,
+    5.004,
+    5.004,
+    4.937,
+    4.929,
+    4.883,
+    4.859,
+    4.867
+   ]
+  },
+  {
+   "name": "Brent",
+   "sub": "Front-month crude",
+   "value": "$82.40",
+   "chg": "−2.81%",
+   "dir": "down",
+   "series": [
+    95.84,
+    92.44,
+    93.14,
+    91.95,
+    91.98,
+    92.57,
+    89.37,
+    91.4,
+    94.61,
+    95.44,
+    95.66,
+    94.79,
+    95.33,
+    92.94,
+    91.63,
+    89.89,
+    90.75,
+    89.7,
+    90.18,
+    84.77,
+    84.78,
+    82.4
+   ]
+  },
+  {
+   "name": "Dollar",
+   "sub": "DXY index",
+   "value": "106.01",
+   "chg": "+0.09%",
+   "dir": "up",
+   "series": [
+    103.41,
+    103.55,
+    103.49,
+    103.86,
+    103.9,
+    103.81,
+    104.32,
+    103.81,
+    103.67,
+    104.01,
+    104.39,
+    104.72,
+    104.84,
+    105.04,
+    104.9,
+    104.64,
+    104.74,
+    104.65,
+    105.67,
+    105.51,
+    105.92,
+    106.01
+   ]
+  }
+ ],
+ "lead": {
+  "section": "ai",
+  "status": {
+   "kind": "new"
+  },
+  "kicker": "AI · Chips and China",
+  "tier": "reported",
+  "basis": "Reuters, citing two people familiar with the matter; Nvidia did not immediately comment",
+  "h": "Nvidia pauses shipments of export-compliant AI chips to China, Reuters reports",
+  "dek": "Nvidia has told Chinese customers it is suspending shipments of four AI chips it is permitted to sell in China under US export controls, including the L20, RTX Pro 5000 and RTX Pro 6000D, two people familiar with the matter told Reuters. The people did not say why or for how long.",
+  "body": [
+   "According to the same sources, Nvidia also cancelled planned small December shipments of its new RTX Pro 5500 and told customers a rack system linking 256 of those cards had been cancelled; one person said that system’s combined computing power would have exceeded US export limits. Reuters reported in October that ByteDance, Alibaba and Tencent had ordered more than 3 million RTX Pro 5500 cards, with a sticker price above $35 billion."
+  ],
+  "why": "My read: this is unconfirmed by Nvidia. If it holds, it removes the lower-performance products the company had relied on to keep selling in China since 2022 restrictions began.",
+  "sources": [
+   {
+    "site": "Reuters via CNBC",
+    "href": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html"
+   }
+  ]
+ },
+ "stories": [
+  {
+   "format": "standard",
+   "section": "ai",
+   "status": {
+    "kind": "new"
+   },
+   "kicker": "AI · Cybersecurity",
+   "tier": "reported",
+   "basis": "Reuters, from data shared by security firms SocRadar, Hudson Rock and Infrawatch",
+   "h": "AI-assisted hacks reach NASA, the Energy Department and the Patent Office",
+   "dek": "Reuters reported that a wave of AI-assisted intrusions hit NASA, the Department of Energy, the US Patent Office and nearly 80 other federal, state and local government bodies after a weakness in Microsoft’s IIS web server software was disclosed. Reuters said it could not immediately establish how severe the intrusions were.",
+   "why": "The victims were identified because the two hackers behind the campaign accidentally exposed their own data online, the security firms said.",
+   "sources": [
+    {
+     "site": "Reuters via The Globe and Mail",
+     "href": "https://www.theglobeandmail.com/business/technology/article-ai-hacking-wave-nasa-department-of-energy-government-agencies/"
+    }
+   ]
+  },
+  {
+   "format": "brief",
+   "section": "ai",
+   "status": {
+    "kind": "new"
+   },
+   "kicker": "AI · Products",
+   "tier": "fact",
+   "basis": "Google announcement",
+   "h": "Google launches a free Gemini agent in four countries",
+   "dek": "Google began rolling out an agent tab in the Gemini app in the US, Canada, Australia and South Korea that can manage Google Calendar, draft Gmail replies, compare prices on the web and call businesses. It is free to try, and Google added agent features to Gemini Live in more than 70 languages.",
+   "sources": [
+    {
+     "site": "Google",
+     "href": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+    }
+   ]
+  },
+  {
+   "format": "standard",
+   "section": "crypto",
+   "status": {
+    "kind": "new"
+   },
+   "kicker": "Crypto · US regulation",
+   "tier": "fact",
+   "basis": "OCC news release 2026-115",
+   "h": "The OCC opens federal licensing for payment stablecoin issuers",
+   "dek": "The Office of the Comptroller of the Currency published its licensing manual for payment stablecoin issuers on Monday and began accepting applications and waiver requests under the GENIUS Act. It asked existing issuers to apply “as soon as possible” so it can act on waivers by January 18, 2027, when the law takes effect.",
+   "why": "My read: that leaves current US issuers about five weeks to obtain a licence or a waiver.",
+   "sources": [
+    {
+     "site": "OCC",
+     "href": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-115.html"
+    }
+   ]
+  },
+  {
+   "format": "brief",
+   "section": "crypto",
+   "status": {
+    "kind": "new"
+   },
+   "kicker": "Crypto · Tokenisation",
+   "tier": "fact",
+   "basis": "Joint Euroclear and Banque de France statement",
+   "h": "France’s central bank and Euroclear launch tokenised commercial paper",
+   "dek": "The first tokenised Negotiable European Commercial Paper issuances are scheduled this week, with eight issuers including Crédit Agricole and Bpifrance, in a market of about €300 billion outstanding. Settlement runs against tokenised central bank money through the Eurosystem’s Pontes platform.",
+   "sources": [
+    {
+     "site": "Euroclear",
+     "href": "https://www.euroclear.com/newsandinsights/en/press/2026/mr-37-bdf-and-euroclear-bring-tokenised-commercial-paper-into-live-market-use.html"
+    }
+   ]
+  },
+  {
+   "format": "brief",
+   "section": "crypto",
+   "status": {
+    "kind": "new"
+   },
+   "kicker": "Ethereum · Protocol",
+   "tier": "fact",
+   "basis": "Vitalik Buterin’s Ethereum Magicians post",
+   "h": "Buterin proposes 160 bits as Ethereum’s long-term security level",
+   "dek": "Proposed parameters for Ethereum’s planned post-quantum signature schemes, leanSPHINCS and leanXMSS, rise from the 144 bits agreed last week to 160 bits. Buterin argues this commits Ethereum to eventually, “not soon”, raising every component to 160 bits. It is a proposal for discussion, not a core developer decision.",
+   "sources": [
+    {
+     "site": "Ethereum Magicians",
+     "href": "https://ethereum-magicians.org/t/why-160-bits-should-be-ethereums-long-term-security-level/30775"
+    }
+   ]
+  },
+  {
+   "format": "brief",
+   "section": "world",
+   "status": {
+    "kind": "new"
+   },
+   "kicker": "Also major · US inflation",
+   "tier": "fact",
+   "basis": "US Bureau of Labor Statistics release",
+   "h": "US producer prices fall 0.1% in November as energy drops",
+   "dek": "The producer price index for final demand fell 0.1% in November after a 0.1% rise in October, led by a 6.8% drop in energy goods; services rose 0.5%. Prices were up 5.7% from a year earlier, and the index excluding food, energy and trade services rose 0.4% for the month.",
+   "sources": [
+    {
+     "site": "BLS",
+     "href": "https://www.bls.gov/news.release/ppi.nr0.htm"
+    }
+   ]
+  }
+ ],
+ "ahead": [
+  {
+   "when": "Wed Dec 16",
+   "what": "Coinbase begins rotating additional BTC wallets."
+  },
+  {
+   "when": "Thu Dec 17",
+   "what": "Commerce Secretary Lutnick testifies to the Senate Banking Committee."
+  },
+  {
+   "when": "Mon Dec 21",
+   "what": "ICE’s USDC margin rule is set to take effect."
+  },
+  {
+   "when": "Mon Jan 18",
+   "what": "GENIUS Act takes effect."
+  }
+ ],
+ "bottomLine": "Washington sets the week’s pace for both beats: the reported chip pause lands three days before Lutnick faces senators who want tighter export enforcement, and federal stablecoin licensing now runs on a fixed deadline. Post-quantum planning keeps spreading across crypto, with Ethereum now debating how much margin to build in."
+}
