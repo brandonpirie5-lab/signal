@@ -1,0 +1,493 @@
+{
+ "date": "2026-12-16",
+ "label": "Wednesday, December 16, 2026",
+ "no": 12,
+ "lede": "An MIT mathematician’s checks of OpenAI’s machine-readable proof of Beal’s conjecture all passed, and Anthropic published figures showing about 43,000 agents running at once inside the company. In crypto, SEC staff cleared WisdomTree to issue tokenized shares inside a regular ETF.",
+ "threeLines": [
+  "Andrew Sutherland at MIT reported that OpenAI’s 176,218-line Lean proof of Beal’s conjecture, from which Fermat’s Last Theorem follows, passed every check he ran; OpenAI says that proof differs from its unreviewed paper.",
+  "Anthropic said about 43,000 agents ran at once on its main internal platform in October, against about 5,300 employees, and that 72% of them worked in teams of 10 or more.",
+  "SEC staff issued a no-action letter letting WisdomTree issue tokenized and traditional shares in one ETF, as bitcoin traded at $43,519 at 9:33 AM ET, down 3.3% in 24 hours."
+ ],
+ "updated": "Updated 9:35 AM ET",
+ "marketsAsOf": "Crypto Dec 16, 9:33 AM ET (CoinGecko, 30 days). Stocks, gold, 10Y, Brent, dollar: Wed Dec 16 intraday, early trading, ET (Yahoo Finance, 1 month).",
+ "markets": [
+  {
+   "name": "Bitcoin",
+   "value": "$43,519",
+   "chg": "−3.3%",
+   "dir": "down",
+   "span": "24h",
+   "series": [
+    65142,
+    64949,
+    63587,
+    63500,
+    61679,
+    60235,
+    60865,
+    62843,
+    60355,
+    58131,
+    60693,
+    59186,
+    59275,
+    59888,
+    59033,
+    61042,
+    59564,
+    52766,
+    51469,
+    42899,
+    45940,
+    46509,
+    46718,
+    50537,
+    47867,
+    45690,
+    48004,
+    47951,
+    46638,
+    45014,
+    43519
+   ]
+  },
+  {
+   "name": "Ether",
+   "value": "$1,347",
+   "chg": "−3.0%",
+   "dir": "down",
+   "span": "24h",
+   "series": [
+    1846,
+    1813,
+    1774,
+    1797,
+    1741,
+    1688,
+    1711,
+    1778,
+    1691,
+    1643,
+    1697,
+    1654,
+    1646,
+    1657,
+    1638,
+    1707,
+    1669,
+    1569,
+    1566,
+    1310,
+    1424,
+    1452,
+    1418,
+    1522,
+    1465,
+    1415,
+    1471,
+    1481,
+    1453,
+    1389,
+    1347
+   ]
+  },
+  {
+   "name": "S&P 500",
+   "value": "6,924",
+   "chg": "+0.45%",
+   "dir": "up",
+   "series": [
+    7417,
+    7341,
+    7324,
+    7176,
+    6910,
+    7237,
+    7201,
+    7183,
+    7297,
+    7345,
+    7404,
+    7401,
+    7406,
+    7297,
+    7223,
+    7257,
+    7258,
+    7047,
+    7066,
+    6985,
+    6893,
+    6924
+   ]
+  },
+  {
+   "name": "Nasdaq",
+   "value": "23,327",
+   "chg": "+0.96%",
+   "dir": "up",
+   "series": [
+    24510,
+    24328,
+    24430,
+    23879,
+    22618,
+    24090,
+    23734,
+    23586,
+    24130,
+    24479,
+    24800,
+    24689,
+    24773,
+    24187,
+    23826,
+    24026,
+    24063,
+    23334,
+    23588,
+    23309,
+    23106,
+    23327
+   ]
+  },
+  {
+   "name": "Dow",
+   "value": "47,620",
+   "chg": "−0.20%",
+   "dir": "down",
+   "series": [
+    51608,
+    50759,
+    50198,
+    49097,
+    48147,
+    49595,
+    50019,
+    50183,
+    50775,
+    50824,
+    50935,
+    51257,
+    51157,
+    50761,
+    50421,
+    50739,
+    50735,
+    49149,
+    48994,
+    48500,
+    47714,
+    47620
+   ]
+  },
+  {
+   "name": "Gold",
+   "sub": "Feb futures",
+   "value": "$3,660",
+   "chg": "−2.08%",
+   "dir": "down",
+   "series": [
+    3853,
+    3864,
+    3742,
+    3686,
+    3515,
+    3651,
+    3562,
+    3536,
+    3640,
+    3666,
+    3628,
+    3680,
+    3771,
+    3783,
+    3785,
+    3797,
+    3802,
+    3746,
+    3744,
+    3690,
+    3738,
+    3660
+   ]
+  },
+  {
+   "name": "10Y",
+   "sub": "Treasury yield",
+   "value": "4.87%",
+   "chg": "+3 bp",
+   "dir": "up",
+   "series": [
+    5.121,
+    5.103,
+    5.066,
+    5.052,
+    4.912,
+    4.918,
+    4.904,
+    4.848,
+    4.936,
+    4.923,
+    5.054,
+    5.076,
+    5.076,
+    5.022,
+    5.004,
+    5.004,
+    4.937,
+    4.929,
+    4.883,
+    4.859,
+    4.839,
+    4.871
+   ]
+  },
+  {
+   "name": "Brent",
+   "sub": "Front-month crude",
+   "value": "$83.87",
+   "chg": "+0.84%",
+   "dir": "up",
+   "series": [
+    92.44,
+    93.14,
+    91.95,
+    91.98,
+    92.57,
+    89.37,
+    91.4,
+    94.61,
+    95.44,
+    95.66,
+    94.79,
+    95.33,
+    92.94,
+    91.63,
+    89.89,
+    90.75,
+    89.7,
+    90.18,
+    84.77,
+    84.78,
+    83.17,
+    83.87
+   ]
+  },
+  {
+   "name": "Dollar",
+   "sub": "DXY index",
+   "value": "106.30",
+   "chg": "+0.55%",
+   "dir": "up",
+   "series": [
+    103.55,
+    103.49,
+    103.86,
+    103.9,
+    103.81,
+    104.32,
+    103.81,
+    103.67,
+    104.01,
+    104.39,
+    104.72,
+    104.84,
+    105.04,
+    104.9,
+    104.64,
+    104.74,
+    104.65,
+    105.67,
+    105.51,
+    105.92,
+    105.72,
+    106.3
+   ]
+  }
+ ],
+ "lead": {
+  "section": "ai",
+  "status": {
+   "kind": "new"
+  },
+  "kicker": "AI · Mathematics",
+  "tier": "fact",
+  "basis": "Andrew Sutherland’s published verification report (MIT), checking OpenAI’s openai/math repository",
+  "h": "OpenAI’s machine-checked proof of Beal’s conjecture passes independent checks",
+  "dek": "Andrew Sutherland, a senior research scientist at MIT, reported on Tuesday that OpenAI’s Lean proof of Beal’s conjecture passed every check he ran, including two independent kernel replays of all 925 modules. Fermat’s Last Theorem is deduced from it in one short module.",
+  "body": [
+   "The proof comes to 176,218 lines of Lean on top of Mathlib and depends only on Lean’s three standard axioms, the report says. It relies on large finite computations carried out by the kernel. Sutherland notes that his checks confirm the statements in OpenAI’s challenge files, not whether those statements say what the accompanying paper claims. OpenAI’s own scope document says the Lean proof uses a different argument from the paper, which has not been peer reviewed."
+  ],
+  "why": "My read: a formal proof that passes independent kernel checks is strong evidence the theorem as stated in Lean is proved; mathematicians will still have to assess the paper’s argument. It is the second famous open problem OpenAI has claimed this week.",
+  "sources": [
+   {
+    "site": "MIT (Sutherland verification report)",
+    "href": "https://math.mit.edu/~drew/beal/"
+   }
+  ]
+ },
+ "stories": [
+  {
+   "format": "standard",
+   "section": "ai",
+   "status": {
+    "kind": "new"
+   },
+   "kicker": "AI · Agents",
+   "tier": "fact",
+   "basis": "Anthropic Institute report “Evidence from scaling agents at Anthropic”; the figures are Anthropic’s own",
+   "h": "Anthropic reports about 43,000 AI agents running at once internally",
+   "dek": "Anthropic’s most-used internal agent platform had about 43,000 agents running at any one time in October, up from about 30,000 in August, compared with about 5,300 employees. The share of agents working in teams of 10 or more rose from 1% in March to 72% in October.",
+   "why": "Anthropic says agents author over 90% of the changes merged into its main codebase, and that one 3.8-hour stretch in October produced as much agent output as all of March.",
+   "sources": [
+    {
+     "site": "Anthropic",
+     "href": "https://www.anthropic.com/institute/scaling-agents"
+    }
+   ]
+  },
+  {
+   "format": "standard",
+   "section": "ai",
+   "status": {
+    "kind": "new"
+   },
+   "kicker": "AI · Misuse",
+   "tier": "fact",
+   "basis": "Joint disclosure: Anthropic report with a Meta section; OpenAI published its own report",
+   "h": "AI labs disrupt a Moscow firm’s scheme to recruit foreigners for Russia’s army",
+   "dek": "Anthropic, OpenAI and Meta said a Moscow-registered software company, which Anthropic identified as Skala Technologies, used their services to recruit job-seekers in countries including Zimbabwe, the DR Congo and Ecuador with offers of noncombat work in Russia’s armed forces. Anthropic said about 190 people entered the pipeline in September and at least 15 travelled to Russia.",
+   "why": "Anthropic said the operation used Claude as a “back office” to build recruit-tracking software and draft recruiters’ scripts; records showed recruits were meant to be enlisted as frontline soldiers.",
+   "sources": [
+    {
+     "site": "Anthropic",
+     "href": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+    }
+   ]
+  },
+  {
+   "format": "brief",
+   "section": "ai",
+   "status": {
+    "kind": "new"
+   },
+   "kicker": "AI · Models",
+   "tier": "fact",
+   "basis": "Google DeepMind and NVIDIA announcements",
+   "h": "Google and NVIDIA release new decision models",
+   "dek": "Google DeepMind released Gemini Decision 2, which returns probability scores for fixed questions instead of generating text, at $0.10 per million input tokens with no output-token fees; Google says it scores 79 on the Artificial Analysis Decision Index, tied for first. NVIDIA released Nemotron 3.5 Decision, an open 8B model and its first of this type.",
+   "sources": [
+    {
+     "site": "Google",
+     "href": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+    },
+    {
+     "site": "NVIDIA",
+     "href": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/"
+    }
+   ]
+  },
+  {
+   "format": "standard",
+   "section": "crypto",
+   "status": {
+    "kind": "new"
+   },
+   "kicker": "Crypto · Tokenization",
+   "tier": "fact",
+   "basis": "SEC staff no-action letter, as quoted by CoinDesk and The Block; WisdomTree statement",
+   "h": "SEC staff clear WisdomTree to issue tokenized shares inside a regular ETF",
+   "dek": "SEC staff said on Tuesday they would not recommend enforcement if WisdomTree’s proposed 500 Digital ETF, which tracks the 500 largest US companies, issues tokenized shares alongside traditional ones. The two share types would have the same net asset value and voting rights, and investors could convert between them one-for-one.",
+   "why": "A no-action letter is staff guidance, not a rule, but WisdomTree says the structure could let other ETFs issue shares onchain without launching separate products.",
+   "sources": [
+    {
+     "site": "CoinDesk",
+     "href": "https://www.coindesk.com/tokenization/2026/12/15/wisdomtree-gets-sec-relief-that-could-open-usd16-trillion-etf-market-for-tokenization"
+    },
+    {
+     "site": "The Block",
+     "href": "https://www.theblock.co/news/regulation/2026-12-15-sec-no-action-letter-opens-door-wisdomtrees-tokenized-500-company-etf-455657"
+    }
+   ]
+  },
+  {
+   "format": "standard",
+   "section": "crypto",
+   "status": {
+    "kind": "new"
+   },
+   "kicker": "Bitcoin · On-chain data",
+   "tier": "reported",
+   "basis": "K33 Research report, as reported by FXStreet and The Block",
+   "h": "K33: 60.7% of bitcoin’s supply is held at a loss, the most since 2015",
+   "dek": "About 60.7% of circulating bitcoin is held below its acquisition price, K33 Research said on Tuesday, above the 60.6% peak of 2019 and 55.1% in 2022, and the highest share since January 2015’s 64.2%. K33 said long-term holders’ share fell from 78.5% to 73.7% in 10 days.",
+   "why": "K33 said part of that drop may reflect coins moved to new addresses for cryptographic-security reasons rather than sales.",
+   "sources": [
+    {
+     "site": "FXStreet",
+     "href": "https://www.fxstreet.com/cryptocurrencies/news/bitcoin-bear-market-deepens-as-607-of-supply-sits-at-a-loss-k33-202612152128"
+    }
+   ]
+  },
+  {
+   "format": "brief",
+   "section": "crypto",
+   "status": {
+    "kind": "new"
+   },
+   "kicker": "Crypto · Exchanges",
+   "tier": "fact",
+   "basis": "Coinbase and BlackRock announcements, as reported by The Block",
+   "h": "Coinbase lists tokens tracking 11 iShares ETFs, including IBIT, on Base",
+   "dek": "Coinbase launched 11 tokens referencing BlackRock iShares ETFs, including IBIT, IVV, SOXX and IAU, each backed by an ETF share in custody and tradable around the clock on Base; they are separate Coinbase-issued products, not ETF shares, and are closed to US persons. On Tuesday Coinbase also opened US perpetual futures on 55 stocks and two ETFs.",
+   "sources": [
+    {
+     "site": "The Block",
+     "href": "https://www.theblock.co/news/markets/2026-12-16-coinbase-tokenized-blackrock-ishares-etfs-base-455714"
+    },
+    {
+     "site": "The Block",
+     "href": "https://www.theblock.co/news/business/2026-12-15-coinbase-stock-perps-the-us-57-listings-jpmorgan-visa-tesla-455631"
+    }
+   ]
+  },
+  {
+   "format": "brief",
+   "section": "crypto",
+   "status": {
+    "kind": "new"
+   },
+   "kicker": "Crypto · US politics",
+   "tier": "fact",
+   "basis": "Senate Banking hearing, as reported by The Block",
+   "h": "Senators question the OCC over World Liberty Financial’s trust-bank approval",
+   "dek": "Democratic senators pressed Comptroller Jonathan Gould on Tuesday over the conditional approval granted in August for World Liberty Financial to set up a national trust bank. Gould said USD1’s issuer is not the charter applicant and that the stablecoin met redemptions during its recent depeg.",
+   "sources": [
+    {
+     "site": "The Block",
+     "href": "https://www.theblock.co/newsletters/the-daily/2026-12-16-bitcoin-worst-bear-market-since-2015-senators-scrutinize-wlfis-bank-charter-more-crypto-news-455704"
+    }
+   ]
+  }
+ ],
+ "ahead": [
+  {
+   "when": "Thu Dec 17",
+   "what": "Commerce Secretary Lutnick testifies to the Senate Banking Committee."
+  },
+  {
+   "when": "Mon Dec 21",
+   "what": "ICE’s USDC margin rule is set to take effect."
+  },
+  {
+   "when": "Thu Dec 31",
+   "what": "SEC deadline to set aside Coinbase’s stock-perp listing rules and order a separate review, per The Block."
+  },
+  {
+   "when": "Mon Jan 18",
+   "what": "GENIUS Act takes effect."
+  }
+ ],
+ "bottomLine": "Two kinds of verification ran through the day: machine checking that turns an AI-written proof into something testable, and regulators deciding how much of the existing ETF wrapper can move onchain. Both still leave a human step outstanding, peer review for the mathematics and a formal rule rather than staff relief for tokenized funds."
+}
