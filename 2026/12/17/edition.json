@@ -1,0 +1,438 @@
+{
+ "date": "2026-12-17",
+ "label": "Thursday, December 17, 2026",
+ "no": 13,
+ "lede": "Four states asked a federal court to pause new frontier AI until it is independently shown to be safe, and Commerce Secretary Howard Lutnick faced senators over Nvidia chips reaching China. In crypto, CleanSpark disclosed large bitcoin sales to fund data centers.",
+ "threeLines": [
+  "Four state attorneys general sued OpenAI, Anthropic, Google, Meta, SpaceX and others in federal court, asking a judge to halt training and release of new “high-risk” AI until independent checks show it is reasonably safe.",
+  "Commerce Secretary Howard Lutnick told the Senate Banking Committee he expects Alice Huang and her associate Kang Wei to be indicted “very soon”, as senators questioned how Nvidia chips reached China.",
+  "CleanSpark said it sold about 7,442 bitcoin since September 30 for about $372 million to fund Texas data centers, as bitcoin traded at $45,201 at 9:29 AM ET, up 3.3% in 24 hours."
+ ],
+ "updated": "Updated 9:50 AM ET",
+ "marketsAsOf": "Crypto Dec 17, 9:29 AM ET (CoinGecko, 30 days). Stocks, gold, 10Y, Brent, dollar: Thu Dec 17 early trading, ET (Yahoo Finance, 1 month).",
+ "markets": [
+  {
+   "name": "Bitcoin",
+   "value": "$45,201",
+   "chg": "+3.3%",
+   "dir": "up",
+   "span": "24h",
+   "series": [
+    64949,
+    63874,
+    63978,
+    61818,
+    60512,
+    60664,
+    63697,
+    59953,
+    58013,
+    60810,
+    61432,
+    59060,
+    59640,
+    59120,
+    60591,
+    59782,
+    52451,
+    51908,
+    42240,
+    46031,
+    46596,
+    47628,
+    49578,
+    48149,
+    46557,
+    47804,
+    47856,
+    46854,
+    45788,
+    43750,
+    45201
+   ]
+  },
+  {
+   "name": "Ether",
+   "value": "$1,439",
+   "chg": "+5.2%",
+   "dir": "up",
+   "span": "24h",
+   "series": [
+    1813,
+    1789,
+    1811,
+    1752,
+    1701,
+    1701,
+    1805,
+    1688,
+    1630,
+    1702,
+    1724,
+    1640,
+    1653,
+    1639,
+    1702,
+    1678,
+    1547,
+    1581,
+    1294,
+    1417,
+    1455,
+    1447,
+    1474,
+    1471,
+    1443,
+    1467,
+    1480,
+    1452,
+    1398,
+    1368,
+    1439
+   ]
+  },
+  {
+   "name": "S&P 500",
+   "value": "7,066",
+   "chg": "+1.32%",
+   "dir": "up",
+   "series": [
+    7341,
+    7324,
+    7176,
+    6910,
+    7237,
+    7201,
+    7183,
+    7297,
+    7345,
+    7404,
+    7401,
+    7406,
+    7297,
+    7223,
+    7257,
+    7258,
+    7047,
+    7066,
+    6985,
+    6893,
+    6974,
+    7066
+   ]
+  },
+  {
+   "name": "Nasdaq",
+   "value": "23,888",
+   "chg": "+1.87%",
+   "dir": "up",
+   "series": [
+    24328,
+    24430,
+    23879,
+    22618,
+    24090,
+    23734,
+    23586,
+    24130,
+    24479,
+    24800,
+    24689,
+    24773,
+    24187,
+    23826,
+    24026,
+    24063,
+    23334,
+    23588,
+    23309,
+    23106,
+    23448,
+    23888
+   ]
+  },
+  {
+   "name": "Dow",
+   "value": "48,187",
+   "chg": "+0.57%",
+   "dir": "up",
+   "series": [
+    50759,
+    50198,
+    49097,
+    48147,
+    49595,
+    50019,
+    50183,
+    50775,
+    50824,
+    50935,
+    51257,
+    51157,
+    50761,
+    50421,
+    50739,
+    50735,
+    49149,
+    48994,
+    48500,
+    47714,
+    47916,
+    48187
+   ]
+  },
+  {
+   "name": "Gold",
+   "sub": "Feb futures",
+   "value": "$3,692",
+   "chg": "+1.45%",
+   "dir": "up",
+   "series": [
+    3864,
+    3742,
+    3686,
+    3515,
+    3651,
+    3562,
+    3536,
+    3640,
+    3666,
+    3628,
+    3680,
+    3771,
+    3783,
+    3785,
+    3797,
+    3802,
+    3746,
+    3744,
+    3690,
+    3738,
+    3639,
+    3692
+   ]
+  },
+  {
+   "name": "10Y",
+   "sub": "Treasury yield",
+   "value": "4.95%",
+   "chg": "+6 bp",
+   "dir": "up",
+   "series": [
+    5.103,
+    5.066,
+    5.052,
+    4.912,
+    4.918,
+    4.904,
+    4.848,
+    4.936,
+    4.923,
+    5.054,
+    5.076,
+    5.076,
+    5.022,
+    5.004,
+    5.004,
+    4.937,
+    4.929,
+    4.883,
+    4.859,
+    4.839,
+    4.895,
+    4.951
+   ]
+  },
+  {
+   "name": "Brent",
+   "sub": "Front-month crude",
+   "value": "$86.95",
+   "chg": "+0.89%",
+   "dir": "up",
+   "series": [
+    93.14,
+    91.95,
+    91.98,
+    92.57,
+    89.37,
+    91.4,
+    94.61,
+    95.44,
+    95.66,
+    94.79,
+    95.33,
+    92.94,
+    91.63,
+    89.89,
+    90.75,
+    89.7,
+    90.18,
+    84.77,
+    84.78,
+    83.17,
+    86.18,
+    86.95
+   ]
+  },
+  {
+   "name": "Dollar",
+   "sub": "DXY index",
+   "value": "106.32",
+   "chg": "−0.28%",
+   "dir": "down",
+   "series": [
+    103.49,
+    103.86,
+    103.9,
+    103.81,
+    104.32,
+    103.81,
+    103.67,
+    104.01,
+    104.39,
+    104.72,
+    104.84,
+    105.04,
+    104.9,
+    104.64,
+    104.74,
+    104.65,
+    105.67,
+    105.51,
+    105.92,
+    105.72,
+    106.62,
+    106.32
+   ]
+  }
+ ],
+ "lead": {
+  "section": "ai",
+  "status": {
+   "kind": "new"
+  },
+  "kicker": "AI · Law",
+  "tier": "fact",
+  "basis": "Rhode Island Attorney General’s press release on the complaint filed in the U.S. District Court for the District of Rhode Island; company statements to Axios",
+  "h": "Four states sue frontier AI labs to halt new “high-risk” models until shown safe",
+  "dek": "The attorneys general of Rhode Island, Kentucky, New Mexico and New Hampshire filed a federal lawsuit on Wednesday against entities tied to Alphabet, Anthropic, Google, OpenAI, Meta and SpaceX, and China’s Alibaba, DeepSeek, Moonshot AI and Z.ai. They ask the court to stop training and release of new high-risk AI until independent verification shows the models are reasonably safe.",
+  "body": [
+   "The states also seek court-approved monitors paid for by the companies, public disclosure of safety incidents and near misses, at least 10% of computing power for safety research, strict liability for harms, and a bar on confidentiality agreements that block whistleblowers. The suit seeks no financial penalties and does not target commonly used commercial AI. A motion for an expedited preliminary injunction is aimed at OpenAI, Anthropic, Google, SpaceX and Meta. The claims include abnormally dangerous activity, public nuisance, negligence and violations of the Children’s Online Privacy Protection Act."
+  ],
+  "why": "Anthropic told Axios it agrees AI needs strong government oversight but disagrees with the claims; an OpenAI spokesperson said safety systems need to keep pace as AI becomes more capable. The allegations have not been tested in court.",
+  "sources": [
+   {
+    "site": "Rhode Island Attorney General",
+    "href": "https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent"
+   },
+   {
+    "site": "Axios",
+    "href": "https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai"
+   }
+  ]
+ },
+ "stories": [
+  {
+   "format": "standard",
+   "section": "ai",
+   "status": {
+    "kind": "update",
+    "changed": "The hearing listed in Ahead took place this morning."
+   },
+   "kicker": "AI · Chips",
+   "tier": "reported",
+   "basis": "Senate Banking Committee hearing notice; testimony as reported live by CBS News",
+   "h": "Lutnick tells senators he expects indictments “very soon” in Nvidia chip case",
+   "dek": "At the Senate Banking Committee’s “Oversight of U.S. Export Controls” hearing on Thursday, Commerce Secretary Howard Lutnick said he expects Alice Huang and her associate Kang Wei to be indicted “very soon”. In his opening statement he rejected the idea that he is “soft on national security”.",
+   "why": "Senators of both parties are asking how advanced Nvidia chips reached China and whether Commerce delayed action against Singapore-based Megaspeed; the hearing was continuing at publication.",
+   "sources": [
+    {
+     "site": "CBS News (live)",
+     "href": "https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/"
+    },
+    {
+     "site": "Senate Banking Committee",
+     "href": "https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/"
+    }
+   ]
+  },
+  {
+   "format": "brief",
+   "section": "ai",
+   "status": {
+    "kind": "new"
+   },
+   "kicker": "AI · US–China",
+   "tier": "reported",
+   "basis": "Xinhua readout as reported by CNBC; Trump interview with Reuters; U.S. official to ABC News",
+   "h": "Beijing says Trump offered to export more chips to China; U.S. says policy unchanged",
+   "dek": "China’s readout of Tuesday’s Trump–Xi dinner in Doral, Florida, said Trump told Xi the U.S. was willing to export more chips and that the two sides agreed to cooperate on chips, without saying which. Trump told Reuters “the non-elite chips — we would love to do that”; a U.S. official told ABC News there is “no change” to chip export policy.",
+   "sources": [
+    {
+     "site": "CNBC",
+     "href": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html"
+    },
+    {
+     "site": "ABC News",
+     "href": "https://abcnews.com/Politics/trump-tells-xi-us-export-chips-china-chinese/story?id=138974735"
+    }
+   ]
+  },
+  {
+   "format": "standard",
+   "section": "crypto",
+   "status": {
+    "kind": "new"
+   },
+   "kicker": "Bitcoin · Miners",
+   "tier": "fact",
+   "basis": "CleanSpark press release, Dec 17",
+   "h": "CleanSpark sells about 7,442 bitcoin to fund Texas data centers",
+   "dek": "CleanSpark said it has sold about 7,442 bitcoin since September 30 for gross proceeds of about $372 million, and held about 7,543 bitcoin on December 15, substantially all covered by put protection at a strike price of about $45,000 per coin. The company also said ERCOT granted final Base Load classifications for 585 MW across its Sealy and Brazoria sites.",
+   "why": "CEO Matt Schultz said the sales reflect the capital intensity of developing the Texas sites; CleanSpark expects first energization at Sealy in mid-2027 and Brazoria at year-end 2027.",
+   "sources": [
+    {
+     "site": "CleanSpark (PR Newswire)",
+     "href": "https://www.prnewswire.com/news-releases/cleanspark-announces-key-texas-power-milestone-and-strategic-monetization-of-bitcoin-302970145.html"
+    }
+   ]
+  },
+  {
+   "format": "brief",
+   "section": "crypto",
+   "status": {
+    "kind": "new"
+   },
+   "kicker": "Crypto · US politics",
+   "tier": "fact",
+   "basis": "Senate Democratic caucus vote, as reported by CoinDesk",
+   "h": "Sherrod Brown will chair the Senate committee that oversees the CFTC",
+   "dek": "Senate Democrats on Wednesday chose Ohio’s Sherrod Brown, sworn in on Tuesday, to chair the Agriculture Committee in the next Congress, over Michael Bennet. The committee oversees the CFTC and any crypto market-structure bill will need its sign-off; CoinDesk reports Elizabeth Warren was named the next chair of Senate Banking.",
+   "sources": [
+    {
+     "site": "CoinDesk",
+     "href": "https://www.coindesk.com/policy/2026/12/15/u-s-senator-sherrod-brown-wins-leadership-of-senate-panel-overseeing-cftc"
+    }
+   ]
+  }
+ ],
+ "ahead": [
+  {
+   "when": "Mon Dec 21",
+   "what": "ICE’s USDC margin rule is set to take effect."
+  },
+  {
+   "when": "Thu Dec 31",
+   "what": "SEC deadline to set aside Coinbase’s stock-perp listing rules and order a separate review, per The Block."
+  },
+  {
+   "when": "Sun Jan 10",
+   "what": "The U.S.–China tariff truce is due to expire, per CNBC."
+  },
+  {
+   "when": "Mon Jan 18",
+   "what": "GENIUS Act takes effect."
+  }
+ ],
+ "bottomLine": "Oversight of AI is arriving through courts and Congress at once: the states’ injunction motion targets five U.S. labs, and Democrats’ committee picks put critics of the crypto industry in charge of the panels overseeing the SEC and CFTC. Next to watch are a court schedule for that motion and whether the indictments Lutnick described are filed."
+}
