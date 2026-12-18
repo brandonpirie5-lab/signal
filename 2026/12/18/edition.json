@@ -1,0 +1,546 @@
+{
+ "date": "2026-12-18",
+ "label": "Friday, December 18, 2026",
+ "no": 14,
+ "lede": "Anthropic opens an AI-generated biology catalog backed by $100 million in grants, Micron posts a 366% revenue surge on AI memory demand, and Europe adopts its first countrywide crypto sanctions ban.",
+ "threeLines": [
+  "Anthropic published Claude Conjectures, an open catalog of several hundred AI-generated biology leads, and committed up to $100 million in grants for scientists to test them experimentally.",
+  "The European Union adopted its 22nd Russia sanctions package, banning transactions with KuCoin and 25 other crypto entities from December 18 and activating its first countrywide crypto ban against Kyrgyzstan from January 7.",
+  "Micron reported $63.61 billion in fiscal Q1 revenue, up 366% year over year on AI memory demand, as bitcoin traded at $44,355 at 9:37 AM ET, down 3.5% in 24 hours."
+ ],
+ "updated": "Updated 9:40 AM ET",
+ "marketsAsOf": "Crypto Dec 18, 9:37 AM ET (CoinGecko, 30 days). Stocks, gold, 10Y, Brent, dollar: Fri Dec 18 close, ET (Yahoo Finance, 1 month).",
+ "markets": [
+  {
+   "name": "Bitcoin",
+   "value": "$44,355",
+   "chg": "−3.5%",
+   "dir": "down",
+   "span": "24h",
+   "series": [
+    63587,
+    63500,
+    61679,
+    60235,
+    60865,
+    62843,
+    60355,
+    58131,
+    60693,
+    59186,
+    59275,
+    59888,
+    59033,
+    61042,
+    59564,
+    52766,
+    51469,
+    42899,
+    45940,
+    46509,
+    46718,
+    50537,
+    47867,
+    45690,
+    48004,
+    47951,
+    46638,
+    45014,
+    43399,
+    45975,
+    44355
+   ]
+  },
+  {
+   "name": "Ether",
+   "value": "$1,441",
+   "chg": "−2.7%",
+   "dir": "down",
+   "span": "24h",
+   "series": [
+    1774,
+    1797,
+    1741,
+    1688,
+    1711,
+    1778,
+    1691,
+    1643,
+    1697,
+    1654,
+    1646,
+    1657,
+    1638,
+    1707,
+    1669,
+    1569,
+    1566,
+    1310,
+    1424,
+    1452,
+    1418,
+    1522,
+    1465,
+    1415,
+    1471,
+    1481,
+    1453,
+    1389,
+    1338,
+    1481,
+    1441
+   ]
+  },
+  {
+   "name": "S&P 500",
+   "value": "7,203",
+   "chg": "+0.09%",
+   "dir": "up",
+   "series": [
+    7324,
+    7176,
+    6910,
+    7237,
+    7201,
+    7183,
+    7297,
+    7345,
+    7404,
+    7401,
+    7406,
+    7297,
+    7223,
+    7257,
+    7258,
+    7047,
+    7066,
+    6985,
+    6893,
+    6974,
+    7197,
+    7203
+   ]
+  },
+  {
+   "name": "Nasdaq",
+   "value": "24,415",
+   "chg": "−0.02%",
+   "dir": "down",
+   "series": [
+    24430,
+    23879,
+    22618,
+    24090,
+    23734,
+    23586,
+    24130,
+    24479,
+    24800,
+    24689,
+    24773,
+    24187,
+    23826,
+    24026,
+    24063,
+    23334,
+    23588,
+    23309,
+    23106,
+    23448,
+    24420,
+    24415
+   ]
+  },
+  {
+   "name": "Dow",
+   "value": "49,096",
+   "chg": "+0.25%",
+   "dir": "up",
+   "series": [
+    50198,
+    49097,
+    48147,
+    49595,
+    50019,
+    50183,
+    50775,
+    50824,
+    50935,
+    51257,
+    51157,
+    50761,
+    50421,
+    50739,
+    50735,
+    49149,
+    48994,
+    48500,
+    47714,
+    47916,
+    48974,
+    49096
+   ]
+  },
+  {
+   "name": "Gold",
+   "sub": "Feb futures",
+   "value": "$3,655",
+   "chg": "−2.14%",
+   "dir": "down",
+   "series": [
+    3742,
+    3686,
+    3515,
+    3651,
+    3562,
+    3536,
+    3640,
+    3666,
+    3628,
+    3680,
+    3771,
+    3783,
+    3785,
+    3797,
+    3802,
+    3746,
+    3744,
+    3690,
+    3738,
+    3639,
+    3735,
+    3655
+   ]
+  },
+  {
+   "name": "10Y",
+   "sub": "Treasury yield",
+   "value": "4.99%",
+   "chg": "+2 bp",
+   "dir": "up",
+   "series": [
+    5.066,
+    5.052,
+    4.912,
+    4.918,
+    4.904,
+    4.848,
+    4.936,
+    4.923,
+    5.054,
+    5.076,
+    5.076,
+    5.022,
+    5.004,
+    5.004,
+    4.937,
+    4.929,
+    4.883,
+    4.859,
+    4.839,
+    4.895,
+    4.971,
+    4.987
+   ]
+  },
+  {
+   "name": "Brent",
+   "sub": "Front-month crude",
+   "value": "$87.99",
+   "chg": "−1.86%",
+   "dir": "down",
+   "series": [
+    91.95,
+    91.98,
+    92.57,
+    89.37,
+    91.4,
+    94.61,
+    95.44,
+    95.66,
+    94.79,
+    95.33,
+    92.94,
+    91.63,
+    89.89,
+    90.75,
+    89.7,
+    90.18,
+    84.77,
+    84.78,
+    83.17,
+    86.18,
+    89.66,
+    87.99
+   ]
+  },
+  {
+   "name": "Dollar",
+   "sub": "DXY index",
+   "value": "106.32",
+   "chg": "+0.26%",
+   "dir": "up",
+   "series": [
+    103.86,
+    103.9,
+    103.81,
+    104.32,
+    103.81,
+    103.67,
+    104.01,
+    104.39,
+    104.72,
+    104.84,
+    105.04,
+    104.9,
+    104.64,
+    104.74,
+    104.65,
+    105.67,
+    105.51,
+    105.92,
+    105.72,
+    106.62,
+    106.05,
+    106.32
+   ]
+  }
+ ],
+ "lead": {
+  "section": "ai",
+  "status": {
+   "kind": "new"
+  },
+  "kicker": "AI · Biology",
+  "tier": "fact",
+  "basis": "Anthropic announcement (Dec 17, 2026)",
+  "h": "Anthropic opens “Claude Conjectures” catalog with up to $100 million in biology grants",
+  "dek": "The company is publishing several hundred AI-generated leads from public genomics data so outside labs can run the experiments.",
+  "body": [
+   "Over the past two months, Anthropic’s molecular biology team worked with teams of Claude agents on publicly available genomics data, generating tens of thousands of candidate discoveries and curating several hundred into an open catalog, Claude Conjectures, published December 17.",
+   "Listed conjectures include genetic codes read eight letters at a time rather than three, a previously overlooked gene active in the human brain, naturally occurring gene editors, an RNA splicing form potentially linked to postviral autoimmune diseases, and a new family of olfactory receptors in sharks. Each entry states a specific claim, summarizes the evidence, and suggests experiments; Anthropic notes the conjectures have not yet been experimentally confirmed.",
+   "Anthropic committed up to $100 million in grants for researchers to design and conduct lab tests, with applications linked beside each entry. In its own lab, the company reported preliminary experimental evidence supporting four conjectures in an accompanying technical paper, including a new family of RNA-guided DNA-cutting enzymes and what may be the first described self-splicing proteins in animals."
+  ],
+  "why": "Turning AI-generated hypotheses into an open, grant-funded catalog tests whether frontier models can shift the bottleneck in experimental biology from hypothesis generation to wet-lab verification.",
+  "sources": [
+   {
+    "site": "Anthropic",
+    "href": "https://www.anthropic.com/conjectures"
+   }
+  ]
+ },
+ "stories": [
+  {
+   "format": "standard",
+   "section": "ai",
+   "status": {
+    "kind": "new"
+   },
+   "kicker": "AI · Chips & memory",
+   "tier": "fact",
+   "basis": "Micron Q1 FY2027 earnings release (Dec 17, 2026)",
+   "h": "Micron revenue jumps 366% to $63.61 billion on AI memory demand",
+   "dek": "The memory maker posted an 86.7% GAAP gross margin in fiscal Q1 and guided to $68.0 billion for the current quarter.",
+   "why": "Micron reported $63.61 billion in fiscal Q1 revenue for the quarter ended December 3, up from $13.64 billion a year earlier and $54.23 billion the prior quarter, with GAAP net income of $47.21 billion ($41.19 per diluted share) and $48.25 billion in operating cash flow. The company ended the quarter with $119.15 billion in cash and marketable securities, spent $11.73 billion on net capital expenditures, and guided fiscal Q2 revenue to $68.0 billion, plus or minus $1.5 billion, at an approximately 87% gross margin.",
+   "sources": [
+    {
+     "site": "Micron IR",
+     "href": "https://investors.micron.com/quarterly-results"
+    }
+   ]
+  },
+  {
+   "format": "brief",
+   "section": "ai",
+   "status": {
+    "kind": "new"
+   },
+   "kicker": "AI · Open models",
+   "tier": "fact",
+   "basis": "Mistral AI announcement (Dec 17, 2026)",
+   "h": "Mistral and Nvidia preview Mistral 5 Nano and Flash open-weight models",
+   "dek": "Jointly pretrained through the Nemotron Coalition, the 95B (7B active) Nano preview runs on a single Nvidia Hopper GPU while the 422B (24B active) Flash preview scores 40.4 on the Artificial Analysis Intelligence Index.",
+   "sources": [
+    {
+     "site": "Mistral AI",
+     "href": "https://mistral.ai/news/mistral-5/"
+    }
+   ]
+  },
+  {
+   "format": "major",
+   "section": "crypto",
+   "status": {
+    "kind": "update",
+    "changed": "The EU Council adopted its 22nd Russia sanctions package Dec 17, banning KuCoin from Dec 18 and Kyrgyzstan crypto providers from Jan 7."
+   },
+   "kicker": "Crypto · Sanctions",
+   "tier": "fact",
+   "basis": "Council of the European Union (Dec 17, 2026); Chainalysis",
+   "h": "EU adopts 22nd Russia sanctions package, banning KuCoin and Kyrgyzstan’s crypto sector",
+   "dek": "It is the bloc’s first activation of its crypto anti-circumvention tool against an entire country, alongside transaction bans on 26 crypto-related entities.",
+   "body": [
+    "On December 17, the Council of the European Union adopted its 22nd package of sanctions against Russia and extended its economic sanctions for 36 months, through the end of December 2029. The package targets crypto operators, platforms, and wallets linked to Russia’s A7 payment network and its ruble-backed A7A5 token, imposing Article 5ad transaction bans on 26 crypto-related entities—including KuCoin (Peken Global Limited), Heleket, and TokenSpot—effective December 18, with a narrow wind-down exception through January 7, 2027.",
+    "For the first time, the EU also activated its crypto anti-circumvention tool against a third country, prohibiting transactions with crypto service providers established in Kyrgyzstan starting January 7, 2027, citing persistent sanctions circumvention. The Council added a new legal criterion enabling future designations of entities supporting Russia’s crypto infrastructure and placed transaction bans on 64 additional banks and financial institutions across Russia and third countries including Kyrgyzstan, Serbia, and Vietnam."
+   ],
+   "why": "Moving from individual exchange listings to a countrywide crypto prohibition creates a new enforcement precedent for jurisdictions used to route sanctioned flows.",
+   "sources": [
+    {
+     "site": "EU Council",
+     "href": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu/"
+    },
+    {
+     "site": "Chainalysis",
+     "href": "https://www.chainalysis.com/blog/european-union-22nd-russia-sanctions-packages-crypto/"
+    }
+   ]
+  },
+  {
+   "format": "standard",
+   "section": "crypto",
+   "status": {
+    "kind": "new"
+   },
+   "kicker": "Crypto · Security",
+   "tier": "fact",
+   "basis": "Binance post (Dec 17, 2026); The Block",
+   "h": "Binance sets January 31 and March deadlines for post-quantum upgrades",
+   "dek": "The exchange will migrate eligible cold wallets to single-use addresses by the end of Q1 and earmarked at least $10 million for 57 collaborating projects.",
+   "why": "Following Coinbase’s January 19 target for single-use bitcoin keys, Binance said on December 17 it expects to complete upgrades to selected secure connections and internal key-management systems by January 31, 2027, and retire reused cold-wallet addresses for eligible assets by the end of March. Binance noted that single-use addresses do not eliminate transaction-time risk or replace native protocol upgrades, and said 57 listed projects expressed interest in collaborating under its at-least-$10-million post-quantum support program.",
+   "sources": [
+    {
+     "site": "Binance on X",
+     "href": "https://x.com/binance/status/2133602765708697839"
+    },
+    {
+     "site": "The Block",
+     "href": "https://www.theblock.co/news/business/2026-12-17-binance-post-quantum-plan-infrastructure-upgrades-wallet-migration-10m-funding-456008"
+    }
+   ]
+  },
+  {
+   "format": "standard",
+   "section": "crypto",
+   "status": {
+    "kind": "update",
+    "changed": "Thursday’s $89.4 million outflow extended the U.S. spot bitcoin ETF outflow streak to six straight sessions totaling $1.15 billion."
+   },
+   "kicker": "Crypto · ETF flows",
+   "tier": "fact",
+   "basis": "Farside Investors (Dec 18, 2026)",
+   "h": "U.S. spot bitcoin ETFs hit six straight days of outflows, totaling $1.15 billion",
+   "dek": "Thursday’s $89.4 million net redemption brought the six-session drawdown since December 10 to $1,153.0 million.",
+   "why": "Grayscale’s GBTC (−$62.1 million), BlackRock’s IBIT (−$36.4 million), and Fidelity’s FBTC (−$33.0 million) led Thursday’s outflows, partly offset by $47.0 million of inflows into Grayscale’s BTC Mini Trust.",
+   "chart": {
+    "title": "Bitcoin, daily, last 30 days",
+    "values": [
+     63587,
+     63500,
+     61679,
+     60235,
+     60865,
+     62843,
+     60355,
+     58131,
+     60693,
+     59186,
+     59275,
+     59888,
+     59033,
+     61042,
+     59564,
+     52766,
+     51469,
+     42899,
+     45940,
+     46509,
+     46718,
+     50537,
+     47867,
+     45690,
+     48004,
+     47951,
+     46638,
+     45014,
+     43399,
+     45975,
+     44355
+    ],
+    "start": "Nov 18",
+    "end": "Dec 18",
+    "floor": 40000,
+    "ceiling": 70000,
+    "ticks": [
+     40000,
+     55000,
+     70000
+    ],
+    "fmt": "usd-k",
+    "source": "CoinGecko"
+   },
+   "sources": [
+    {
+     "site": "Farside Investors",
+     "href": "https://farside.co.uk/btc/"
+    }
+   ]
+  }
+ ],
+ "onX": [
+  {
+   "author": "OpenAI",
+   "handle": "OpenAI",
+   "href": "https://x.com/OpenAI/status/2133672576673026071",
+   "when": "Dec 17, 4:15 PM ET",
+   "label": "fact",
+   "why": "Released its inaugural Public Benefit Impact Report detailing metrics across four stated corporate mission goals."
+  },
+  {
+   "author": "Google DeepMind",
+   "handle": "GoogleDeepMind",
+   "href": "https://x.com/GoogleDeepMind/status/2133608262620561906",
+   "when": "Dec 17, 12:00 PM ET",
+   "label": "fact",
+   "why": "Released EmbeddingGemma for Biomedicine, a new open model built on Gemma 4 for searching across X-rays, clinical notes, and guidelines inside secure hospital networks."
+  },
+  {
+   "author": "AI at Meta",
+   "handle": "AIatMeta",
+   "href": "https://x.com/AIatMeta/status/2133626130967965841",
+   "when": "Dec 17, 1:11 PM ET",
+   "label": "fact",
+   "why": "Opened Muse Realtime Voice, a speech-to-speech system paired with an agentic text backend, to developers through the Meta Model API."
+  }
+ ],
+ "ahead": [
+  {
+   "when": "Mon Dec 21",
+   "what": "ICE’s USDC margin rule is set to take effect."
+  },
+  {
+   "when": "Thu Dec 31",
+   "what": "SEC deadline to set aside Coinbase’s stock-perp listing rules and order a separate review, per The Block."
+  },
+  {
+   "when": "Thu Jan 7",
+   "what": "EU ban on transactions with Kyrgyzstan-based crypto providers takes effect, and the wind-down window for newly listed exchanges including KuCoin closes."
+  },
+  {
+   "when": "Sun Jan 10",
+   "what": "The U.S.–China tariff truce is due to expire, per CNBC."
+  },
+  {
+   "when": "Mon Jan 18",
+   "what": "FDIC GENIUS Act rule takes effect."
+  },
+  {
+   "when": "Tue Jan 19",
+   "what": "Coinbase’s target for moving all stored BTC to single-use keys."
+  },
+  {
+   "when": "Sun Jan 31",
+   "what": "Binance’s deadline for completing selected post-quantum system and key-management upgrades."
+  }
+ ],
+ "bottomLine": "Two parallel tracks are hardening at once: AI capital and compute spending are still compounding into record hardware margins at Micron while labs push agentic workflows into experimental biology and open-weight models. On the crypto side, major exchanges are putting hard Q1 dates on post-quantum key migrations at the same time Europe’s 22nd sanctions package expands enforcement from individual platforms to entire jurisdictions. Both trends set clear near-term checkpoints in January, from the EU’s January 7 Kyrgyzstan cutoff to Coinbase’s January 19 and Binance’s January 31 security deadlines."
+}
