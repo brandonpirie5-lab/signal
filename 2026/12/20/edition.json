@@ -4,8 +4,8 @@
  "no": 16,
  "label": "Sunday, December 20, 2026",
  "updated": "Updated 6:27 AM ET",
- "lede": "Anthropic moves to block its next flagship model from helping outsiders train AI, Google's Gemini agents close a 34-year theoretical math gap, and the U.S. Senate stalls a $1.15 trillion defense bill.",
- "ogDescription": "Everything that matters. Nothing that doesn't. 5-minute daily intelligence briefing for December 20, 2026.",
+ "lede": "Anthropic says its next Claude Opus will block help with language-model pretraining research, Google's Gemini agents close a 34-year theoretical math gap, and the U.S. Senate stalls a $1.15 trillion defense bill.",
+ "ogDescription": "Anthropic says its next Claude Opus will block help with language-model pretraining research, Google's Gemini agents close a 34-year theoretical math gap, and the U.S. Senate stalls a $1.15 trillion defense bill.",
  "marketsAsOf": "Crypto: Dec 20, 6:27 AM ET (24h rolling) · Stocks, gold, rates: Fri Dec 18 close · Sparklines show 1-month trend",
  "markets": [
   {
@@ -5561,7 +5561,7 @@
  },
  "threeLines": [
   {
-   "text": "Anthropic will block its next flagship Claude model from helping outsiders train language models, while keeping its internal models unrestricted.",
+   "text": "Anthropic says its next Claude Opus will block help with research on pretraining, the first stage of training language models. Its internal research models won’t face that specific limit.",
    "target": "story-anthropic-pretraining"
   },
   {
@@ -5580,13 +5580,13 @@
   "kicker": "AI · Safety & Policy",
   "tier": "fact",
   "evidenceLabel": "Company announcement",
-  "h": "Anthropic will block its next flagship model from helping outsiders train AI",
-  "dek": "Starting with its next Opus release, Claude will refuse language-model pretraining work and fall back to older versions, though Anthropic's internal models remain unrestricted.",
+  "h": "Anthropic’s next Claude Opus will block help with language-model pretraining research",
+  "dek": "Anthropic says its next Claude Opus will block help with research on pretraining, the first stage of training language models. Its internal research models won’t face that specific limit.",
   "body": [
-   "Anthropic co-founder and Responsible Scaling Officer Sam McCandlish announced that starting with the next flagship <em>Claude Opus</em> release, Anthropic will block external users from using Claude for large-language-model pretraining research—covering training data, tokenizers, architectures, optimizers, and scaling across all model sizes. Blocked requests will visibly fall back to an earlier model in Anthropic's apps (opt-in on the API). Since November's <em>Claude Fable 5.2</em>, Anthropic has also adjusted public training to keep AI-research capabilities near <em>Opus 5.5</em>.",
-   "McCandlish warned that models are finding <strong>compute multipliers</strong>—algorithmic shortcuts that train stronger models with fewer chips—which, unlike specialized hardware, cannot be recalled once shared. Crucially, Anthropic's own internal models have no such limits, and McCandlish acknowledged the blocks will catch some legitimate or unrelated work."
+   "Anthropic says its next flagship <em>Claude Opus</em> will block help with research on pretraining—the first stage of training language models—covering training data, tokenizers, architectures, optimizers, and scaling across all model sizes. Blocked requests will visibly fall back to an earlier model in Anthropic's apps (opt-in on the API). Since November's <em>Claude Fable 5.2</em>, Anthropic has also adjusted public training to keep AI-research capabilities near <em>Opus 5.5</em>.",
+   "Co-founder and Responsible Scaling Officer Sam McCandlish warned that models are finding <strong>compute multipliers</strong>—algorithmic shortcuts that train stronger models with fewer chips—which, unlike specialized hardware, cannot be recalled once shared. Its internal research models won't face that specific limit, and McCandlish acknowledged the blocks will catch some legitimate or unrelated work."
   ],
-  "why": "This is the first time a leading lab has formally refused to let its public flagship help outsiders train foundation models. Whether that slows proliferation—or drives developers toward open-weight models—remains untested.",
+  "why": "This is the first time a leading lab has formally refused to let its public flagship help outsiders with research on pretraining language models. Whether that slows proliferation—or drives developers toward open-weight models—remains untested.",
   "exploreDeeper": {
    "heading": "What is excluded and what Anthropic is changing internally",
    "bullets": [
@@ -5605,7 +5605,8 @@
     "site": "Sam McCandlish on X",
     "href": "https://x.com/Sam_McCandlish/status/2134118897267728668"
    }
-  ]
+  ],
+  "correctionNote": "Correction (Dec. 20, 2026, 12:49 PM ET): An earlier headline and summary described Anthropic's block too broadly and called its internal models unrestricted. The block applies specifically to research on pretraining language models, and Anthropic's internal research models will not face that specific limit."
  },
  "stories": [
   {
@@ -5743,7 +5744,7 @@
    "h": "U.S. Senate stalls $1.15 trillion defense bill over Iran war spending",
    "dek": "The 56–42 vote fell four short of advancing the measure, threatening a 65-year streak of annual passage even as senators renewed Section 702 surveillance powers.",
    "body": [
-    "The U.S. Senate voted <strong>56–42</strong> on Sunday against advancing the <strong>$1.15 trillion</strong> 2027 National Defense Authorization Act—four votes short of the 60 needed—threatening a 65-year streak of annual passage since 1961. The bill, up sharply from nearly $900 billion authorized in 2025, stalled over partisan clashes on funding and limits for the ongoing U.S.–Israel war with Iran, begun in late February without congressional authorization.",
+    "The Senate voted <strong>56–42</strong> in favor of ending debate on whether to take up the <strong>$1.15 trillion</strong> 2027 National Defense Authorization Act. The motion needed 60 votes and fell four short, threatening a 65-year streak of annual passage since 1961. The bill, up sharply from nearly $900 billion authorized in 2025, stalled over partisan clashes on funding and limits for the ongoing U.S.–Israel war with Iran, begun in late February without congressional authorization.",
     "Separately, senators voted <strong>73–25</strong> to renew <strong>Section 702</strong> of the Foreign Intelligence Surveillance Act for warrantless foreign-target surveillance. If leaders do not retry the defense bill before year-end, rewriting it falls to the incoming Democratic majority on January 3."
    ],
    "why": "Stalling the annual defense bill before a congressional power shift delays Pentagon procurement and troop policy during an active Middle East war.",
@@ -5756,6 +5757,10 @@
    },
    "sources": [
     {
+     "site": "U.S. Senate Daily Press",
+     "href": "https://www.dailypress.senate.gov/saturday-december-19-2026/"
+    },
+    {
      "site": "Reuters (via Straits Times)",
      "href": "https://www.straitstimes.com/world/united-states/us-senate-blocks-defence-policy-bill-approves-renewal-of-key-surveillance-law"
     },
@@ -5763,7 +5768,8 @@
      "site": "The Hill",
      "href": "https://thehill.com/homenews/senate/6293035-senate-ndaa-defense-bill-vote-fails/"
     }
-   ]
+   ],
+   "correctionNote": "Correction (Dec. 20, 2026, 12:49 PM ET): An earlier web story reversed the procedural vote on the defense bill. Fifty-six senators voted in favor and 42 against, falling four votes short of the 60 required. The sent email summary correctly stated that the bill stalled."
   },
   {
    "id": "story-china-gallium",
